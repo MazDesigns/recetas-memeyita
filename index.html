@@ -189,6 +189,8 @@ img { max-width: 100%; }
 .trucos { padding-bottom: 48px; display: flex; flex-direction: column; gap: 16px; }
 .trucos h2 { font-size: 1.6rem; color: var(--green); }
 
+.svideo { display: block; margin-top: 12px; }
+.svideo video { display: block; width: 100%; max-width: 520px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 12px; background: #e9e2d3; cursor: pointer; }
 .sfotos { display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
 .sfotos img { width: 180px; max-width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 12px; display: block; }
 @media (max-width: 760px) { .sfotos img { width: calc(50% - 4px); } .sfotos img:only-child { width: 100%; } }
@@ -1710,9 +1712,13 @@ const REMEDIOS = [
     ],
     pasos: [
       { e: "🫙", t: "Esterilizar el envase", d: "Usa un envase de vidrio con tapa, bien esterilizado." },
-      { e: "🧄", t: "Preparar los ajos", d: "Llena el envase hasta la mitad con ajos pelados. Pueden ir enteros, picados chiquitos o con un par de toques de licuadora de mano, como hace la mamá de Vane." },
-      { e: "🍯", t: "Cubrir con miel", d: "Llena el envase casi por completo con la miel cruda." },
-      { e: "⏳", t: "Dejar fermentar", d: "Déjalo tapado en la encimera y remuévelo cada vez que te acuerdes. Empezará a formar burbujitas por la fermentación.", tt: "1 a 2 días" },
+      { e: "🧄", t: "Separar los dientes", d: "Separa la cabeza de ajo en dientes. Ayúdate con la punta de un cuchillo.", video: "videos/miel-ajo-1.mp4" },
+      { e: "🔪", t: "Pelar los ajos", d: "Corta la puntita de cada diente y quítale la concha.", video: "videos/miel-ajo-2.mp4" },
+      { e: "🫙", t: "Llenar medio envase", d: "Pon los ajos pelados en el envase hasta llenar más o menos la mitad.", video: "videos/miel-ajo-3.mp4" },
+      { e: "🌀", t: "Triturar (opcional)", d: "Pueden ir enteros, picados chiquitos o con un par de toques de licuadora de mano, como hace la mamá de Vane.", video: "videos/miel-ajo-4.mp4" },
+      { e: "🍯", t: "Cubrir con miel", d: "Llena el envase casi por completo con la miel cruda.", video: "videos/miel-ajo-5.mp4" },
+      { e: "🥄", t: "Mezclar", d: "Remueve bien para que la miel cubra todos los ajos.", video: "videos/miel-ajo-6.mp4" },
+      { e: "⏳", t: "Tapar y dejar fermentar", d: "Tápalo y déjalo en la encimera. Remuévelo cada vez que te acuerdes: empezará a formar burbujitas por la fermentación.", tt: "1 a 2 días", video: "videos/miel-ajo-7.mp4" },
       { e: "❄️", t: "Guardar en la nevera", d: "Pasado ese tiempo, guárdalo en la nevera y úsalo cuando quieras." }
     ],
     extras: [{ titulo: "Cómo se usa", items: [
@@ -1909,6 +1915,471 @@ const REMEDIOS = [
         ["Diluido", "Puedes mezclarlo con un poquito de agua si prefieres."]
       ]]]
     }
+  },
+  {
+    id: "serum-ah", titulo: "Sérum de ácido hialurónico al 1%", categoria: "Para la piel", de: "Vane Maia",
+    plato: "💧", color: "#dcebf3",
+    descripcion: "Una base sencilla de ácido hialurónico en agua, que también se usa como ingrediente en otras fórmulas.",
+    nota: "Del cuaderno de Vane Maia. AH es ácido hialurónico.",
+    facts: [["Receta de", "Vane Maia"], ["Reposo", "8 a 12 h"]],
+    ingredientes: [
+      { e: "💧", n: "Agua", c: 98.4, u: "g" },
+      { e: "✨", n: "Ácido hialurónico (en polvo)", c: 1, u: "g" },
+      { e: "🧪", n: "Conservante", c: 0.6, u: "g" }
+    ],
+    pasos: [
+      { e: "✨", t: "Espolvorear el AH", d: "Espolvorea el ácido hialurónico sobre la superficie del agua." },
+      { e: "⏳", t: "Tapar y reposar", d: "Tapa y deja que se hidrate.", tt: "8 a 12 h" },
+      { e: "🧪", t: "Conservante y envasar", d: "Añade el conservante y envasa." }
+    ]
+  },
+  {
+    id: "tonico-facial-vane", titulo: "Tónico facial de Vane", categoria: "Para la piel", de: "Vane Maia",
+    plato: "🌼", color: "#f2ecd2",
+    descripcion: "Tónico de hidrolato de manzanilla, té verde y aloe vera. Rinde 110 ml.",
+    nota: "Del cuaderno de Vane Maia.",
+    pendientes: ["¿Cómo se prepara? (¿solo se mezclan los ingredientes?)", "¿Cómo se hace la infusión de té verde? La nota dice “¼ cup + 1 tsp tea”."],
+    facts: [["Receta de", "Vane Maia"], ["Rinde", "110 ml"]],
+    ingredientes: [
+      { e: "🌼", n: "Hidrolato de manzanilla", c: 76.5, u: "ml" },
+      { e: "🍵", n: "Infusión de té verde (¼ taza de agua + 1 cdta de té)", c: 22, u: "ml" },
+      { e: "🌵", n: "Aloe vera", c: 11, u: "ml" },
+      { e: "🧪", n: "Conservante", c: 0.5, u: "ml" }
+    ]
+  },
+  {
+    id: "aceite-facial", titulo: "Aceite facial antioxidante", categoria: "Para la piel", de: "Vane Maia",
+    plato: "🫒", color: "#ecf0d2",
+    descripcion: "Aceite de uva, jojoba y ricino con vitamina E e incienso. Rinde 30 ml.",
+    nota: "Del cuaderno de Vane Maia. AE es aceite esencial.",
+    pendientes: ["¿Solo se mezclan los aceites y se envasa? ¿En qué tipo de frasco?"],
+    facts: [["Receta de", "Vane Maia"], ["Rinde", "30 ml"]],
+    ingredientes: [
+      { e: "🍇", n: "Aceite de semilla de uva (70%)", c: 21, u: "ml" },
+      { e: "🌰", n: "Aceite de jojoba (18%)", c: 5.5, u: "ml" },
+      { e: "🫘", n: "Aceite de ricino (10%)", c: 3, u: "ml" },
+      { e: "💊", n: "Vitamina E (1%)", c: 7, u: "gotas" },
+      { e: "🌲", n: "Aceite esencial de incienso (1%)", c: 3, u: "gotas" }
+    ]
+  },
+  {
+    id: "crema-facial", titulo: "Crema facial", categoria: "Para la piel", de: "Vane Maia",
+    plato: "🧴", color: "#f3e6e1",
+    descripcion: "Una emulsión que hidrata y humecta: fase acuosa con hidrolato y glicerina, y fase oleosa con argán y karité.",
+    nota: "Del cuaderno de Vane Maia. Revisa el índice comedogénico de los aceites y mantecas: lo ideal es grado 0, así sirve para todo tipo de piel; para piel muy seca sin tendencia al acné se puede usar hasta grado 3.",
+    facts: [["Receta de", "Vane Maia"]],
+    ingredientes: [
+      { g: "Fase acuosa", e: "💧", n: "Agua destilada", c: 42.45, u: "%" },
+      { e: "🌸", n: "Hidrolato", c: 35, u: "%" },
+      { e: "💧", n: "Glicerina", c: 2, u: "%" },
+      { g: "Fase oleosa", e: "🫒", n: "Aceite de argán", c: 10, u: "%" },
+      { e: "🧈", n: "Manteca de karité", c: 4, u: "%" },
+      { e: "⚪", n: "Alcohol cetílico", c: 3, u: "%" },
+      { e: "🕯️", n: "Cera NF (emulsionante)", c: 3, u: "%" },
+      { g: "Fase fría", e: "🧪", n: "Conservante", c: 0.5, u: "%" },
+      { e: "🌿", n: "Aceite esencial", c: 0.05, u: "%" }
+    ],
+    pasos: [
+      { e: "⚖️", t: "Separar las fases", d: "Pesa la fase oleosa y la acuosa en dos envases separados." },
+      { e: "🔥", t: "Fundir la fase oleosa", d: "Funde la fase oleosa a baño María." },
+      { e: "🌀", t: "Emulsionar", d: "Retira del calor e incorpora lentamente la fase acuosa a la oleosa mientras agitas, hasta que emulsione bien." },
+      { e: "🌡️", t: "Fase fría", d: "Cuando la mezcla esté por debajo de 50 °C, agrega el conservante y el aceite esencial." },
+      { e: "🫙", t: "Envasar", d: "Envasa la crema." }
+    ],
+    extras: [{ titulo: "Bueno saber", items: [{ e: "💧", t: "Hidratar", d: "Es aportar agua o ingredientes que la absorben y la retienen, como el ácido hialurónico o la glicerina." }, { e: "🧈", t: "Humectar", d: "Es reponer aceites y ácidos grasos, y formar una barrera que ayuda a retener la hidratación." }, { e: "🌀", t: "El emulsionante", d: "Hace falta para que el agua y el aceite se mezclen." }] }]
+  },
+  {
+    id: "serum-hidratante", titulo: "Sérum hidratante", categoria: "Para la piel", de: "Vane Maia",
+    plato: "✨", color: "#e2ecf5",
+    descripcion: "Sérum ligero de hidrolato, pantenol (vitamina B5), glicerina y ácido hialurónico.",
+    nota: "Del cuaderno de Vane Maia. El ácido hialurónico atrae y retiene agua; la vitamina B5 hidrata, calma y ayuda a regenerar la piel.",
+    pendientes: ["Los porcentajes suman más de 100%: ¿el pantenol es 0,4% en vez de 4%?"],
+    facts: [["Receta de", "Vane Maia"], ["Reposo", "24 h"]],
+    ingredientes: [
+      { e: "💧", n: "Agua destilada", c: 75.35, u: "%" },
+      { e: "🌸", n: "Hidrolato", c: 20, u: "%" },
+      { e: "💊", n: "Pantenol (por confirmar)", c: 4, u: "%" },
+      { e: "💧", n: "Glicerina", c: 3, u: "%" },
+      { e: "✨", n: "Ácido hialurónico", c: 0.75, u: "%" },
+      { e: "🧪", n: "Conservante", c: 0.5, u: "%" }
+    ],
+    pasos: [
+      { e: "⚖️", t: "Pesar el agua y el hidrolato", d: "Pésalos en un recipiente limpio." },
+      { e: "🌀", t: "Agregar el resto", d: "Agrega el pantenol, la glicerina y el conservante, y mezcla bien." },
+      { e: "✨", t: "Añadir el AH", d: "Añade el ácido hialurónico como en lluvia y déjalo hidratar; toda la noche sirve. Se formará el gel.", tt: "24 h" },
+      { e: "🫙", t: "Envasar", d: "Envasa en vidrio con gotero o válvula dispensadora." }
+    ]
+  },
+  {
+    id: "serum-niacinamida", titulo: "Sérum de ácido hialurónico y niacinamida", categoria: "Para la piel", de: "Vane Maia",
+    plato: "🌹", color: "#f5dfe4",
+    descripcion: "Sérum con la solución de ácido hialurónico al 1%, agua de rosas, pantenol y niacinamida.",
+    nota: "Del cuaderno de Vane Maia. Usa el sérum de ácido hialurónico al 1% de esta misma sección. pH ideal: 6 a 6,5.",
+    facts: [["Receta de", "Vane Maia"], ["pH", "6 a 6,5"]],
+    ingredientes: [
+      { e: "💧", n: "Solución de ácido hialurónico al 1%", c: 21, u: "g" },
+      { e: "🌹", n: "Agua de rosas", c: 5.5, u: "g" },
+      { e: "💊", n: "Pantenol", c: 1.2, u: "g" },
+      { e: "✨", n: "Niacinamida", c: 1.2, u: "g" },
+      { e: "💧", n: "Glicerina", c: 0.9, u: "g" },
+      { e: "🧪", n: "Conservante", c: 0.15, u: "g" }
+    ],
+    pasos: [
+      { e: "🌀", t: "Mezclar", d: "Mezcla todos los ingredientes." },
+      { e: "🫙", t: "Envasar", d: "Envasa, mejor en un frasco con válvula." }
+    ]
+  },
+  {
+    id: "balsamo-maravilla", titulo: "Bálsamo maravilla", categoria: "Para el cuerpo", de: "Vane Maia",
+    plato: "🌼", color: "#f7e7bf",
+    descripcion: "Bálsamo de oleatos de caléndula y lavanda con cera de abejas, cacao y karité.",
+    nota: "Del cuaderno de Vane Maia. Un oleato es un aceite en el que se maceraron flores o hierbas.",
+    pendientes: ["¿Cómo se prepara? (¿se funde todo a baño María y se vierte en latas, como el salve?)", "¿Qué aceite esencial usas?", "Los porcentajes suman un poco más de 100%: ¿alguno es distinto?"],
+    facts: [["Receta de", "Vane Maia"]],
+    ingredientes: [
+      { e: "🌼", n: "Oleato de caléndula", c: 28, u: "%" },
+      { e: "💜", n: "Oleato de lavanda", c: 28, u: "%" },
+      { e: "🐝", n: "Cera de abejas", c: 16, u: "%" },
+      { e: "🍫", n: "Manteca de cacao", c: 12, u: "%" },
+      { e: "🧈", n: "Manteca de karité", c: 15, u: "%" },
+      { e: "💊", n: "Vitamina E", c: 1, u: "%" },
+      { e: "🌿", n: "Aceite esencial", c: [0.5, 1], u: "%" }
+    ]
+  },
+  {
+    id: "salve", titulo: "Salve (ungüento)", categoria: "Para el cuerpo", de: "Vane Maia",
+    plato: "🫙", color: "#efe2c6",
+    descripcion: "Ungüento de aceites infusionados con cera de abejas y manteca de cacao.",
+    nota: "Del cuaderno de Vane Maia. ¡No lo sobrecalientes!",
+    facts: [["Receta de", "Vane Maia"]],
+    ingredientes: [
+      { e: "🌼", n: "Aceite(s) infusionado(s)", c: 304, u: "ml" },
+      { e: "🐝", n: "Cera de abejas", c: 27, u: "g" },
+      { e: "🍫", n: "Manteca de cacao", c: 35, u: "g" }
+    ],
+    pasos: [
+      { e: "🔥", t: "Fundir", d: "Funde todo a baño María a fuego medio-bajo, hasta que se disuelva por completo." },
+      { e: "🫙", t: "Envasar", d: "Viértelo enseguida en latas o frascos." },
+      { e: "❄️", t: "Enfriar", d: "Déjalo enfriar." }
+    ]
+  },
+  {
+    id: "body-scrub", titulo: "Exfoliante corporal sólido", categoria: "Para el cuerpo", de: "Vane Maia",
+    plato: "🍬", color: "#f6e1d0",
+    descripcion: "Barritas exfoliantes de manteca de cacao y azúcar, con ylang ylang y lavanda.",
+    nota: "Del cuaderno de Vane Maia. SCI es un tensioactivo suave (isetionato de cocoílo de sodio) que hace un poco de espuma.",
+    facts: [["Receta de", "Vane Maia"]],
+    ingredientes: [
+      { e: "🍫", n: "Manteca de cacao", c: 50, u: "g" },
+      { e: "🥑", n: "Aceite de aguacate", c: 10, u: "g" },
+      { e: "🫧", n: "SCI", c: 5, u: "g" },
+      { e: "🍬", n: "Azúcar", c: 85, u: "g" },
+      { e: "🌼", n: "Aceite esencial de ylang ylang", c: 10, u: "gotas" },
+      { e: "💜", n: "Aceite esencial de lavanda", c: 20, u: "gotas" }
+    ],
+    pasos: [
+      { e: "🔥", t: "Fundir", d: "Funde la manteca de cacao con el aceite de aguacate a baño María." },
+      { e: "🫧", t: "Agregar el SCI", d: "Añade el SCI y mezcla todo muy bien." },
+      { e: "🍬", t: "Agregar el azúcar", d: "Añade el azúcar y sigue mezclando mientras se enfría." },
+      { e: "🌼", t: "Aceites esenciales", d: "Añade los aceites esenciales." },
+      { e: "🧊", t: "Moldear", d: "Vierte en moldes y deja enfriar." }
+    ]
+  },
+  {
+    id: "exfoliante-naranja", titulo: "Exfoliante corporal de naranja y jengibre", categoria: "Para el cuerpo", de: "Vane Maia",
+    plato: "🍊", color: "#fbdcc0",
+    descripcion: "Exfoliante batido de cacao y coco, con jengibre, arcilla rosada y aceite esencial de naranja.",
+    nota: "Del cuaderno de Vane Maia. SCI es un tensioactivo suave que hace un poco de espuma.",
+    facts: [["Receta de", "Vane Maia"]],
+    ingredientes: [
+      { e: "🍫", n: "Manteca de cacao", c: 35, u: "g" },
+      { e: "🥥", n: "Aceite de coco", c: 45, u: "g" },
+      { e: "🫧", n: "SCI", c: 8, u: "g" },
+      { e: "🫚", n: "Jengibre en polvo", c: 4, u: "g" },
+      { e: "🩷", n: "Arcilla rosada", c: 8, u: "g" },
+      { e: "🧂", n: "Sal o azúcar", c: 50, u: "g" },
+      { e: "🧪", n: "Conservante", c: 20, u: "gotas" },
+      { e: "🍊", n: "Aceite esencial de naranja", c: [15, 20], u: "gotas" }
+    ],
+    pasos: [
+      { e: "🔥", t: "Derretir", d: "Derrite la manteca de cacao con el aceite de coco a baño María." },
+      { e: "🫧", t: "Agregar el SCI", d: "Añade el SCI y mezcla bien." },
+      { e: "🫚", t: "Agregar los polvos", d: "Añade el jengibre, la arcilla y la sal o el azúcar." },
+      { e: "❄️", t: "Enfriar", d: "Mételo al congelador.", tt: "10 min" },
+      { e: "🌀", t: "Batir", d: "Sácalo y bátelo con batidor." },
+      { e: "🍊", t: "Terminar", d: "Añade el conservante y el aceite esencial de naranja." }
+    ]
+  },
+  {
+    id: "desodorante", titulo: "Desodorante en crema", categoria: "Para el cuerpo", de: "Vane Maia",
+    plato: "🫧", color: "#e1eef0",
+    descripcion: "Desodorante de karité y coco con almidón y bicarbonato, de pH 6 a 6,5.",
+    nota: "Del cuaderno de Vane Maia. Si el bicarbonato te irrita la piel, prueba primero en una zona pequeña.",
+    facts: [["Receta de", "Vane Maia"], ["pH", "6 a 6,5"]],
+    ingredientes: [
+      { g: "Fase 1", e: "🧈", n: "Manteca de karité (37%)", c: 38, u: "g" },
+      { e: "⚪", n: "Alcohol cetílico (5%)", c: 5, u: "g" },
+      { e: "🥥", n: "Aceite de coco (25%)", c: 25, u: "g" },
+      { e: "🍋", n: "Éster de ácido cítrico (1%)", c: 1, u: "g" },
+      { g: "Polvos", e: "🌽", n: "Almidón (15%)", c: 15, u: "g" },
+      { e: "🧂", n: "Bicarbonato de sodio (15%)", c: 15, u: "g" },
+      { g: "Para terminar", e: "🌿", n: "Aceite esencial: árbol de té, lavanda, etc. (1%)", c: 1, u: "g" },
+      { e: "💊", n: "Vitamina E / tocoferol (1%)", c: 1, u: "g" }
+    ],
+    pasos: [
+      { e: "🔥", t: "Fundir", d: "Funde a baño María la manteca, el alcohol cetílico y el aceite de coco." },
+      { e: "🍋", t: "Éster y nevera", d: "Al terminar, agrega el éster de ácido cítrico y llévalo a la nevera.", tt: "15 a 20 min" },
+      { e: "🌀", t: "Procesar", d: "Procésalo con la minipimer (batidora de mano)." },
+      { e: "🌽", t: "Agregar los polvos", d: "Añade el almidón y el bicarbonato y mezcla con espátula." },
+      { e: "🌿", t: "Terminar", d: "Añade el aceite esencial y la vitamina E." }
+    ]
+  },
+  {
+    id: "pasta-dental", titulo: "Pasta dental casera", categoria: "Para el cuerpo", de: "Vane Maia",
+    plato: "🦷", color: "#e6f0ec",
+    descripcion: "Pasta de dientes de bicarbonato, sal fina, aceite de coco y almidón.",
+    nota: "Del cuaderno de Vane Maia.",
+    aviso: "No lleva flúor y el bicarbonato es abrasivo: si piensas usarla a diario, consúltalo con tu dentista.",
+    pendientes: ["¿Cómo se prepara? (¿se mezcla todo con el aceite de coco blando?)", "¿Cómo se guarda y cuánto dura?"],
+    facts: [["Receta de", "Vane Maia"]],
+    ingredientes: [
+      { e: "🧂", n: "Bicarbonato", c: [2, 3], u: "cdta" },
+      { e: "🧂", n: "Sal fina", c: 1, u: "cdta" },
+      { e: "🥥", n: "Aceite de coco", c: 0.25, u: "taza" },
+      { e: "🌽", n: "Almidón", c: [1, 2], u: "cdta" }
+    ]
+  },
+  {
+    id: "gel-rizos", titulo: "Gel para definir rizos", categoria: "Para el cabello", de: "Vane Maia",
+    plato: "🌀", color: "#dff0e3",
+    descripcion: "Gel ligero de aloe vera con glicerina, goma xantana y pantenol. Rinde 100 g.",
+    nota: "Del cuaderno de Vane Maia. Se usa con el cabello húmedo y dura unos 3 meses.",
+    facts: [["Receta de", "Vane Maia"], ["Rinde", "100 g"], ["Dura", "Unos 3 meses"]],
+    ingredientes: [
+      { e: "🌵", n: "Jugo de aloe vera (sirve hidrolato o infusión)", c: 90, u: "g" },
+      { e: "💧", n: "Glicerina", c: 5, u: "g" },
+      { e: "🌾", n: "Goma xantana", c: 1, u: "g" },
+      { e: "💊", n: "Pantenol", c: 2, u: "g" },
+      { e: "🧪", n: "Conservante", c: 1, u: "g" },
+      { e: "🌿", n: "Aceite esencial", c: 1, u: "g" }
+    ],
+    pasos: [
+      { e: "🌵", t: "Aloe y pantenol", d: "Pesa el aloe, agrega el pantenol en polvo y mezcla hasta que se disuelva bien." },
+      { e: "🌾", t: "Hacer la pasta", d: "Aparte, mezcla la glicerina con la goma xantana hasta formar una pasta uniforme." },
+      { e: "🌀", t: "Formar el gel", d: "Vierte la pasta en el aloe y remueve hasta que se forme un gel ligero. Aquí puedes medir el pH y ajustarlo: debe ser 5." },
+      { e: "🫙", t: "Terminar y envasar", d: "Agrega el resto de los ingredientes y envasa." }
+    ]
+  },
+  {
+    id: "acondicionador-solido", titulo: "Acondicionador sólido", categoria: "Para el cabello", de: "Vane Maia",
+    plato: "🧼", color: "#eee3f3",
+    descripcion: "Barra acondicionadora de BTMS-25 con mantecas, espesantes grasos y un poco de aceite. Rinde 55 g.",
+    nota: "Del cuaderno de Vane Maia. El ingrediente principal son los tensioactivos catiónicos (el BTMS-25), acompañados de mantecas, espesantes grasos y un mínimo de aceites.",
+    facts: [["Receta de", "Vane Maia"], ["Rinde", "55 g"], ["Reposo", "24 h"]],
+    ingredientes: [
+      { e: "🧴", n: "BTMS-25 (50%)", c: 27.5, u: "g" },
+      { e: "🍫", n: "Manteca de cacao (12%)", c: 6.6, u: "g" },
+      { e: "🧈", n: "Manteca de karité (10%)", c: 5.5, u: "g" },
+      { e: "⚪", n: "Alcohol cetílico (10%)", c: 5.5, u: "g" },
+      { e: "⚪", n: "Ácido esteárico (10%)", c: 5.5, u: "g" },
+      { e: "🌰", n: "Aceite de jojoba (3%)", c: 1.65, u: "g" },
+      { e: "🥑", n: "Aceite de aguacate (3%)", c: 1.65, u: "g" },
+      { g: "Fase fría", e: "💊", n: "Vitamina E (1%)", c: 0.55, u: "g" },
+      { e: "🌿", n: "Aceite esencial (1%)", c: 0.55, u: "g" }
+    ],
+    pasos: [
+      { e: "🔥", t: "Fundir", d: "Pesa todo, excepto la fase fría, y llévalo a baño María." },
+      { e: "❄️", t: "Enfriar", d: "Cuando esté fundido, retíralo del calor y déjalo enfriar." },
+      { e: "💊", t: "Fase fría", d: "Cuando empiece a solidificarse por los bordes, agrega la fase fría." },
+      { e: "🧊", t: "Moldear", d: "Vierte en moldes y déjalo reposar.", tt: "24 h" }
+    ]
+  },
+  {
+    id: "aceite-capilar", titulo: "Aceite capilar", categoria: "Para el cabello", de: "Vane Maia",
+    plato: "🌿", color: "#e3efd8",
+    descripcion: "Aceite para humectar y regenerar el cuero cabelludo, con jojoba, ricino, aguacate y aceites esenciales. Rinde 25 g.",
+    nota: "Del cuaderno de Vane Maia. Según el cuaderno, este tipo de aceite puede ayudar con la caspa, los hongos y la caída.",
+    facts: [["Receta de", "Vane Maia"], ["Rinde", "25 g"]],
+    ingredientes: [
+      { e: "🌰", n: "Aceite de jojoba (60%)", c: 15, u: "g" },
+      { e: "🫘", n: "Aceite de ricino (20%)", c: 5, u: "g" },
+      { e: "🥑", n: "Aceite de aguacate (17,5%)", c: 4.38, u: "g" },
+      { e: "💊", n: "Vitamina E (1%)", c: 0.25, u: "g" },
+      { e: "🌱", n: "Aceite esencial de romero (0,5%)", c: 0.13, u: "g" },
+      { e: "💜", n: "Aceite esencial de lavanda (0,5%)", c: 0.13, u: "g" },
+      { e: "🌳", n: "Aceite esencial de árbol de té (0,5%)", c: 0.13, u: "g" }
+    ],
+    pasos: [
+      { e: "⚖️", t: "Pesar y mezclar", d: "Pesa y mezcla todos los ingredientes." },
+      { e: "🫙", t: "Envasar", d: "Envasa en vidrio oscuro." }
+    ]
+  },
+  {
+    id: "tonico-hidrolatos", titulo: "Tónico capilar de hidrolatos", categoria: "Para el cabello", de: "Vane Maia",
+    plato: "🌱", color: "#dcefe6",
+    descripcion: "Mezcla de hidrolatos de romero, menta y lavanda para la caspa, el crecimiento, el brillo y la suavidad.",
+    nota: "Del cuaderno de Vane Maia.",
+    facts: [["Receta de", "Vane Maia"]],
+    ingredientes: [
+      { e: "🌱", n: "Hidrolato de romero", c: 60, u: "%" },
+      { e: "🍃", n: "Hidrolato de menta", c: 30, u: "%" },
+      { e: "💜", n: "Hidrolato de lavanda", c: 10, u: "%" }
+    ],
+    pasos: [
+      { e: "🌀", t: "Mezclar", d: "Mezcla los hidrolatos en esas proporciones." }
+    ]
+  },
+  {
+    id: "tonico-bifasico", titulo: "Tónico capilar bifásico", categoria: "Para el cabello", de: "Vane Maia",
+    plato: "🫧", color: "#f1e4ec",
+    descripcion: "Spray de dos fases para cabello seco y con frizz, con hidrolato de rosas, ácido hialurónico, seda y jojoba. Rinde 100 g.",
+    nota: "Del cuaderno de Vane Maia. Usa la solución de ácido hialurónico al 1% de esta misma sección. Germall Plus es un conservante.",
+    facts: [["Receta de", "Vane Maia"], ["Rinde", "100 g"]],
+    ingredientes: [
+      { g: "Fase acuosa", e: "💧", n: "Agua destilada", c: 35.8, u: "g" },
+      { e: "🌹", n: "Hidrolato de rosas", c: 30, u: "g" },
+      { e: "✨", n: "Solución de ácido hialurónico al 1%", c: 20, u: "g" },
+      { e: "🧵", n: "Proteína de seda", c: 3, u: "g" },
+      { e: "💊", n: "Pantenol", c: 0.5, u: "g" },
+      { e: "🧪", n: "Germall Plus", c: 0.5, u: "g" },
+      { g: "Fase oleosa", e: "🌰", n: "Aceite de jojoba", c: 10, u: "g" },
+      { e: "💊", n: "Vitamina E", c: 0.2, u: "g" }
+    ],
+    pasos: [
+      { e: "⚖️", t: "Pesar", d: "Pesa los ingredientes de cada fase." },
+      { e: "🌀", t: "Unir las fases", d: "Une la fase acuosa con la oleosa." },
+      { e: "🧴", t: "Envasar", d: "Envasa en un frasco con spray. Agítalo antes de usar." }
+    ]
+  },
+  {
+    id: "tonico-ancestral", titulo: "Tónico capilar ancestral", categoria: "Para el cabello", de: "Vane Maia",
+    plato: "🌲", color: "#e6ead2",
+    descripcion: "Extracto alcohólico de romero, menta y corteza de quina, para la caspa, la caída y el cabello frágil.",
+    nota: "Del cuaderno de Vane Maia. Los tónicos capilares se usan para tratar problemas fuera de la limpieza normal. Las hierbas pueden ser frescas o secas, y se eligen según el tipo de cabello.",
+    pendientes: ["¿Cómo preparas la tintura? (¿qué alcohol, cuánta hierba y cuánto tiempo macera?)"],
+    facts: [["Receta de", "Vane Maia"]],
+    ingredientes: [
+      { e: "🌱", n: "Romero", c: null, u: "por confirmar" },
+      { e: "🍃", n: "Menta", c: null, u: "por confirmar" },
+      { e: "🪵", n: "Quina (corteza)", c: null, u: "por confirmar" },
+      { e: "🍶", n: "Alcohol", c: null, u: "por confirmar" }
+    ],
+    pasos: [
+      { e: "🫙", t: "Hacer la tintura", d: "Prepara un extracto de las hierbas en alcohol, como cualquier tintura." },
+      { e: "🧴", t: "Envasar", d: "Envasa en un frasco con spray." },
+      { e: "💆", t: "Aplicar", d: "Aplícalo en el cuero cabelludo con suaves masajes circulares." },
+      { e: "🚿", t: "Retirar", d: "Retíralo con tu lavado habitual.", tt: "2 h después" }
+    ],
+    extras: [{ titulo: "Si el alcohol te irrita", items: [{ e: "💧", t: "Diluido", d: "Mezcla 30% del extracto con 70% de agua destilada y úsalo igual." }] }]
+  },
+  {
+    id: "jarabe-base", titulo: "Jarabe de hierbas (base)", categoria: "Para la salud", de: "Vane Maia",
+    plato: "🍯", color: "#f3e1b9",
+    descripcion: "La fórmula base para convertir cualquier decocción de hierbas en jarabe, con azúcar o papelón.",
+    nota: "Del cuaderno de Vane Maia. Una decocción es una infusión en la que las hierbas se hierven.",
+    facts: [["Receta de", "Vane Maia"]],
+    ingredientes: [
+      { e: "🍵", n: "Decocción de hierbas, ya colada", c: 300, u: "ml" },
+      { e: "🟫", n: "Azúcar o papelón", c: 300, u: "g" }
+    ],
+    pasos: [
+      { e: "🌀", t: "Mezclar", d: "Mezcla la decocción con el azúcar o el papelón." },
+      { e: "❄️", t: "Enfriar y envasar", d: "Déjalo enfriar y envasa. Se puede guardar en la nevera." }
+    ]
+  },
+  {
+    id: "tummy-tamer", titulo: "Glicerito calmante (Tummy Tamer)", categoria: "Para la salud", de: "Vane Maia",
+    plato: "🌼", color: "#eef0d6",
+    descripcion: "Extracto de hierbas en glicerina, para problemas digestivos, resfriado, gripe y fiebre.",
+    nota: "Del cuaderno de Vane Maia. Las cantidades van en partes: usa la misma medida (por ejemplo, una cucharada) para todo.",
+    facts: [["Receta de", "Vane Maia"], ["Macera", "4 semanas"]],
+    ingredientes: [
+      { g: "Hierbas", e: "🌼", n: "Manzanilla", c: 2, u: "partes" },
+      { e: "🍋", n: "Toronjil (melisa)", c: 2, u: "partes" },
+      { e: "🐈", n: "Hierba gatera (nébeda)", c: 2, u: "partes" },
+      { e: "🌱", n: "Semillas de hinojo", c: 1, u: "partes" },
+      { e: "🍃", n: "Menta piperita", c: 1, u: "partes" },
+      { g: "Líquido", e: "💧", n: "Glicerina", c: 3, u: "partes" },
+      { e: "💧", n: "Agua", c: 1, u: "partes" }
+    ],
+    pasos: [
+      { e: "🫙", t: "Hierbas en el frasco", d: "Llena el frasco hasta la mitad con las hierbas." },
+      { e: "💧", t: "Mezclar el líquido", d: "Mezcla la glicerina con el agua." },
+      { e: "🌀", t: "Cubrir", d: "Vierte la mezcla sobre las hierbas y mezcla bien." },
+      { e: "⏳", t: "Macerar", d: "Cierra el frasco y espera, agitándolo a menudo.", tt: "4 semanas" },
+      { e: "🧺", t: "Colar y guardar", d: "Cuela y guárdalo en un envase de vidrio oscuro." }
+    ]
+  },
+  {
+    id: "miel-menstrual", titulo: "Miel infusionada “menstrual”", categoria: "Para la salud", de: "Vane Maia",
+    plato: "🍯", color: "#f6dcc2",
+    descripcion: "Miel con especias y manzanilla, pensada para aliviar los dolores menstruales.",
+    nota: "Del cuaderno de Vane Maia.",
+    aviso: "Lleva miel: no se le da a bebés menores de 1 año.",
+    pendientes: ["¿Cómo se toma y cuánto? (¿una cucharada, en té?)"],
+    facts: [["Receta de", "Vane Maia"]],
+    ingredientes: [
+      { g: "Hierbas machacadas (medio envase)", e: "🟠", n: "Cúrcuma", c: null, u: "sin medida" },
+      { e: "⚫", n: "Pimienta", c: null, u: "sin medida" },
+      { e: "🌸", n: "Clavo", c: null, u: "sin medida" },
+      { e: "⚪", n: "Semillas de amapola", c: null, u: "sin medida" },
+      { e: "🌼", n: "Manzanilla", c: null, u: "sin medida" },
+      { e: "🟤", n: "Canela", c: null, u: "sin medida" },
+      { g: "La miel", e: "🍯", n: "Miel", c: null, u: "hasta llenar" }
+    ],
+    pasos: [
+      { e: "🫙", t: "Las hierbas", d: "Llena medio envase con las hierbas machacadas." },
+      { e: "🍯", t: "La miel", d: "Llénalo por completo con miel." },
+      { e: "🌀", t: "Mezclar", d: "Mezcla bien." },
+      { e: "♨️", t: "Calentar muy suave", d: "Caliéntalo a baño María, a fuego MUY bajo.", tt: "10 min" },
+      { e: "🧺", t: "Guardar", d: "Envuélvelo en un trapo y guárdalo." }
+    ]
+  },
+  {
+    id: "bitter-digestivo", titulo: "Bitter digestivo", categoria: "Para la salud", de: "Vane Maia",
+    plato: "🍸", color: "#e8e6d3",
+    descripcion: "Extracto de manzanilla, cardamomo y eneldo en vodka, para después de comer.",
+    nota: "Del cuaderno de Vane Maia. Conversiones: 0,5 oz ≈ 14 g, 0,1 oz ≈ 3 g, 5,25 oz ≈ 155 ml.",
+    aviso: "Lleva alcohol: no es para niños, embarazadas ni personas que no deban tomar alcohol.",
+    pendientes: ["¿Cómo se prepara y cuánto tiempo macera?", "¿Cuánto se toma y cuándo?"],
+    facts: [["Receta de", "Vane Maia"]],
+    ingredientes: [
+      { e: "🌼", n: "Manzanilla", c: 0.5, u: "oz" },
+      { e: "🟢", n: "Semillas de cardamomo", c: 0.1, u: "oz" },
+      { e: "🌿", n: "Semillas de eneldo", c: 1, u: "cdta" },
+      { e: "🍸", n: "Vodka", c: 5.25, u: "oz" }
+    ]
+  },
+  {
+    id: "te-despues-cena", titulo: "Té para después de cenar", categoria: "Para la salud", de: "Vane Maia",
+    plato: "🍵", color: "#f1ecd2",
+    descripcion: "Infusión digestiva de manzanilla, bergamota silvestre, cáscara de naranja y semillas.",
+    nota: "Del cuaderno de Vane Maia.",
+    pendientes: ["¿Cómo se prepara? (¿cuánto tiempo en infusión?)"],
+    facts: [["Receta de", "Vane Maia"]],
+    ingredientes: [
+      { e: "🌼", n: "Manzanilla", c: 2, u: "cdta" },
+      { e: "🌸", n: "Bergamota silvestre (bee balm)", c: 1, u: "cdta" },
+      { e: "🍊", n: "Cáscara de naranja", c: 1, u: "cdta" },
+      { e: "🌱", n: "Semillas de hinojo, anís o cardamomo", c: 1, u: "cdta" },
+      { e: "💧", n: "Agua", c: 2, u: "taza" }
+    ]
+  },
+  {
+    id: "te-damian", titulo: "Té de Damián", categoria: "Para la salud", de: "Vane Maia",
+    plato: "🫚", color: "#f6e3c4",
+    descripcion: "Infusión de jengibre, cúrcuma, manzanilla, semillas de hinojo y cilantro, con miel y limón.",
+    nota: "Del cuaderno de Vane Maia.",
+    pendientes: ["¿Qué cantidad de cada ingrediente lleva?", "¿Cómo se prepara?"],
+    facts: [["Receta de", "Vane Maia"]],
+    ingredientes: [
+      { e: "🫚", n: "Jengibre", c: null, u: "por confirmar" },
+      { e: "🟠", n: "Cúrcuma", c: null, u: "por confirmar" },
+      { e: "🌼", n: "Manzanilla", c: null, u: "por confirmar" },
+      { e: "🌱", n: "Semillas de hinojo", c: null, u: "por confirmar" },
+      { e: "🌿", n: "Semillas de cilantro", c: null, u: "por confirmar" },
+      { e: "🍯", n: "Miel y limón", c: null, u: "por confirmar" }
+    ]
   },
   {
     id: "agua-arroz", titulo: "Fertilizante de agua de arroz", categoria: "Para las plantas",
@@ -2810,15 +3281,195 @@ const TR_EN = {
     ing: ["Peeled garlic", "Raw honey"],
     pasos: [
       ["Sterilise the jar", "Use a glass jar with a lid, well sterilised."],
-      ["Prepare the garlic", "Fill the jar halfway with peeled garlic. It can be whole, finely chopped or given a couple of pulses with a stick blender, the way Vane's mum does it."],
+      ["Separate the cloves", "Break the head of garlic into cloves. The tip of a knife helps."],
+      ["Peel the garlic", "Trim the tip of each clove and slip off the skin."],
+      ["Fill half the jar", "Put the peeled garlic in the jar until it's about half full."],
+      ["Crush (optional)", "The cloves can stay whole, be finely chopped or get a couple of pulses with a stick blender, the way Vane's mum does it."],
       ["Cover with honey", "Fill the jar almost to the top with the raw honey."],
-      ["Let it ferment", "Leave it covered on the bench and stir it whenever you remember. It will start to form little bubbles as it ferments.", "1 to 2 days"],
+      ["Mix", "Stir well so the honey coats all the garlic."],
+      ["Close and let it ferment", "Close the jar and leave it on the bench. Stir it whenever you remember: it will start to form little bubbles as it ferments.", "1 to 2 days"],
       ["Keep it in the fridge", "After that, keep it in the fridge and use it whenever you like."]
     ],
     extras: [["How to use it", [
       ["By the spoonful", "On its own, by the spoonful, when there are viruses or infections around."],
       ["As food", "On toast with a little white cheese. It's delicious!"]
     ]]]
+  },
+  "serum-ah": {
+    titulo: "1% hyaluronic acid serum", descripcion: "A simple hyaluronic acid base in water, also used as an ingredient in other formulas.",
+    nota: "From Vane Maia's notebook. In the notebook, AH (ácido hialurónico) is hyaluronic acid (HA).",
+    facts: [["Recipe from", "Vane Maia"], ["Rest", "8 to 12 h"]],
+    ing: ["Water", "Hyaluronic acid (powder)", "Preservative"],
+    pasos: [["Sprinkle the HA", "Sprinkle the hyaluronic acid over the surface of the water."], ["Cover and rest", "Cover and leave it to hydrate.", "8 to 12 h"], ["Preserve and bottle", "Add the preservative and bottle it."]]
+  },
+  "tonico-facial-vane": {
+    titulo: "Vane's facial toner", descripcion: "A toner of chamomile hydrosol, green tea and aloe vera. Makes 110 ml.",
+    nota: "From Vane Maia's notebook.",
+    pendientes: ["How is it made? (do you just mix everything?)", "How is the green tea infusion made? The note says “¼ cup + 1 tsp tea”."],
+    facts: [["Recipe from", "Vane Maia"], ["Makes", "110 ml"]],
+    ing: ["Chamomile hydrosol", "Green tea infusion (¼ cup water + 1 tsp tea)", "Aloe vera", "Preservative"]
+  },
+  "aceite-facial": {
+    titulo: "Antioxidant facial oil", descripcion: "Grapeseed, jojoba and castor oil with vitamin E and frankincense. Makes 30 ml.",
+    nota: "From Vane Maia's notebook. EO stands for essential oil.",
+    pendientes: ["Do you just mix the oils and bottle it? In what kind of bottle?"],
+    facts: [["Recipe from", "Vane Maia"], ["Makes", "30 ml"]],
+    ing: ["Grapeseed oil (70%)", "Jojoba oil (18%)", "Castor oil (10%)", "Vitamin E (1%)", "Frankincense essential oil (1%)"]
+  },
+  "crema-facial": {
+    titulo: "Facial cream", descripcion: "An emulsion that hydrates and moisturises: a water phase with hydrosol and glycerine, and an oil phase with argan and shea.",
+    nota: "From Vane Maia's notebook. Check the comedogenic rating of the oils and butters: ideally 0, so it suits every skin type; for very dry skin with no acne tendency you can go up to 3.",
+    facts: [["Recipe from", "Vane Maia"]],
+    ing: ["Water phase::Distilled water", "Hydrosol", "Glycerine", "Oil phase::Argan oil", "Shea butter", "Cetyl alcohol", "NF wax (emulsifier)", "Cool-down phase::Preservative", "Essential oil"],
+    pasos: [["Separate the phases", "Weigh the oil phase and the water phase into two separate containers."], ["Melt the oil phase", "Melt the oil phase in a water bath."], ["Emulsify", "Take off the heat and slowly add the water phase to the oil phase while stirring, until it emulsifies well."], ["Cool-down phase", "When the mixture is below 50 °C, add the preservative and essential oil."], ["Bottle", "Pot the cream."]],
+    extras: [["Good to know", [["Hydrate", "Means adding water, or ingredients that draw it in and hold it, like hyaluronic acid or glycerine."], ["Moisturise", "Means replenishing oils and fatty acids, and forming a barrier that helps hold in hydration."], ["The emulsifier", "It's needed so the water and oil mix."]]]]
+  },
+  "serum-hidratante": {
+    titulo: "Hydrating serum", descripcion: "A light serum of hydrosol, panthenol (vitamin B5), glycerine and hyaluronic acid.",
+    nota: "From Vane Maia's notebook. Hyaluronic acid draws in and holds water; vitamin B5 hydrates, soothes and helps the skin renew.",
+    pendientes: ["The percentages add up to more than 100%: is the panthenol 0.4% rather than 4%?"],
+    facts: [["Recipe from", "Vane Maia"], ["Rest", "24 h"]],
+    ing: ["Distilled water", "Hydrosol", "Panthenol (to confirm)", "Glycerine", "Hyaluronic acid", "Preservative"],
+    pasos: [["Weigh the water and hydrosol", "Weigh them into a clean container."], ["Add the rest", "Add the panthenol, glycerine and preservative, and mix well."], ["Add the HA", "Sprinkle in the hyaluronic acid and leave it to hydrate; overnight works. It will turn into a gel.", "24 h"], ["Bottle", "Bottle in glass with a dropper or pump."]]
+  },
+  "serum-niacinamida": {
+    titulo: "Hyaluronic acid and niacinamide serum", descripcion: "A serum made with the 1% hyaluronic acid solution, rose water, panthenol and niacinamide.",
+    nota: "From Vane Maia's notebook. Use the 1% hyaluronic acid serum from this section. Ideal pH: 6 to 6.5.",
+    facts: [["Recipe from", "Vane Maia"], ["pH", "6 to 6.5"]],
+    ing: ["1% hyaluronic acid solution", "Rose water", "Panthenol", "Niacinamide", "Glycerine", "Preservative"],
+    pasos: [["Mix", "Mix all the ingredients."], ["Bottle", "Bottle it, ideally in a pump bottle."]]
+  },
+  "balsamo-maravilla": {
+    titulo: "Wonder balm", descripcion: "A balm of calendula and lavender infused oils with beeswax, cocoa and shea butter.",
+    nota: "From Vane Maia's notebook. An infused oil (oleato) is oil in which flowers or herbs have been steeped.",
+    pendientes: ["How is it made? (melt everything in a water bath and pour into tins, like the salve?)", "Which essential oil do you use?", "The percentages add up to a little over 100%: is one of them different?"],
+    facts: [["Recipe from", "Vane Maia"]],
+    ing: ["Calendula infused oil", "Lavender infused oil", "Beeswax", "Cocoa butter", "Shea butter", "Vitamin E", "Essential oil"]
+  },
+  "salve": {
+    titulo: "Salve", descripcion: "An ointment of infused oils with beeswax and cocoa butter.",
+    nota: "From Vane Maia's notebook. Don't overheat it!",
+    facts: [["Recipe from", "Vane Maia"]],
+    ing: ["Infused oil(s)", "Beeswax", "Cocoa butter"],
+    pasos: [["Melt", "Melt everything in a water bath over medium-low heat until fully dissolved."], ["Pour", "Immediately pour into tins or jars."], ["Cool", "Let it cool."]]
+  },
+  "body-scrub": {
+    titulo: "Solid body scrub", descripcion: "Exfoliating bars of cocoa butter and sugar, with ylang ylang and lavender.",
+    nota: "From Vane Maia's notebook. SCI is a gentle surfactant (sodium cocoyl isethionate) that adds a little lather.",
+    facts: [["Recipe from", "Vane Maia"]],
+    ing: ["Cocoa butter", "Avocado oil", "SCI", "Sugar", "Ylang ylang essential oil", "Lavender essential oil"],
+    pasos: [["Melt", "Melt the cocoa butter with the avocado oil in a water bath."], ["Add the SCI", "Add the SCI and mix very well."], ["Add the sugar", "Add the sugar and keep mixing as it cools."], ["Essential oils", "Add the essential oils."], ["Mould", "Pour into moulds and let them set."]]
+  },
+  "exfoliante-naranja": {
+    titulo: "Orange and ginger body scrub", descripcion: "A whipped scrub of cocoa and coconut, with ginger, pink clay and orange essential oil.",
+    nota: "From Vane Maia's notebook. SCI is a gentle surfactant that adds a little lather.",
+    facts: [["Recipe from", "Vane Maia"]],
+    ing: ["Cocoa butter", "Coconut oil", "SCI", "Ground ginger", "Pink clay", "Salt or sugar", "Preservative", "Orange essential oil"],
+    pasos: [["Melt", "Melt the cocoa butter with the coconut oil in a water bath."], ["Add the SCI", "Add the SCI and mix well."], ["Add the powders", "Add the ginger, clay and salt or sugar."], ["Chill", "Put it in the freezer.", "10 min"], ["Whip", "Take it out and whip it."], ["Finish", "Add the preservative and orange essential oil."]]
+  },
+  "desodorante": {
+    titulo: "Cream deodorant", descripcion: "A shea and coconut deodorant with starch and bicarb soda, pH 6 to 6.5.",
+    nota: "From Vane Maia's notebook. If bicarb soda irritates your skin, patch-test first.",
+    facts: [["Recipe from", "Vane Maia"], ["pH", "6 to 6.5"]],
+    ing: ["Phase 1::Shea butter (37%)", "Cetyl alcohol (5%)", "Coconut oil (25%)", "Citric acid ester (1%)", "Powders::Starch (15%)", "Bicarb soda (15%)", "To finish::Essential oil: tea tree, lavender, etc. (1%)", "Vitamin E / tocopherol (1%)"],
+    pasos: [["Melt", "Melt the butter, cetyl alcohol and coconut oil in a water bath."], ["Ester and fridge", "Then add the citric acid ester and put it in the fridge.", "15 to 20 min"], ["Blend", "Blend it with a stick blender."], ["Add the powders", "Add the starch and bicarb soda and mix with a spatula."], ["Finish", "Add the essential oil and vitamin E."]]
+  },
+  "pasta-dental": {
+    titulo: "Homemade toothpaste", descripcion: "Toothpaste of bicarb soda, fine salt, coconut oil and starch.",
+    nota: "From Vane Maia's notebook.",
+    aviso: "It has no fluoride and bicarb soda is abrasive: if you plan to use it every day, check with your dentist.",
+    pendientes: ["How is it made? (mix everything into softened coconut oil?)", "How do you store it and how long does it keep?"],
+    facts: [["Recipe from", "Vane Maia"]],
+    ing: ["Bicarb soda", "Fine salt", "Coconut oil", "Starch"]
+  },
+  "gel-rizos": {
+    titulo: "Curl-defining gel", descripcion: "A light aloe vera gel with glycerine, xanthan gum and panthenol. Makes 100 g.",
+    nota: "From Vane Maia's notebook. Use it on damp hair; it keeps about 3 months.",
+    facts: [["Recipe from", "Vane Maia"], ["Makes", "100 g"], ["Keeps", "About 3 months"]],
+    ing: ["Aloe vera juice (hydrosol or tea also work)", "Glycerine", "Xanthan gum", "Panthenol", "Preservative", "Essential oil"],
+    pasos: [["Aloe and panthenol", "Weigh the aloe, add the panthenol powder and mix until fully dissolved."], ["Make the paste", "Separately, mix the glycerine with the xanthan gum into a smooth paste."], ["Form the gel", "Pour the paste into the aloe and stir until a light gel forms. You can check and adjust the pH here: it should be 5."], ["Finish and bottle", "Add the rest of the ingredients and bottle it."]]
+  },
+  "acondicionador-solido": {
+    titulo: "Solid conditioner", descripcion: "A conditioner bar of BTMS-25 with butters, fatty thickeners and a little oil. Makes 55 g.",
+    nota: "From Vane Maia's notebook. The key ingredients are the cationic surfactants (BTMS-25), with butters, fatty thickeners and a minimum of oils.",
+    facts: [["Recipe from", "Vane Maia"], ["Makes", "55 g"], ["Rest", "24 h"]],
+    ing: ["BTMS-25 (50%)", "Cocoa butter (12%)", "Shea butter (10%)", "Cetyl alcohol (10%)", "Stearic acid (10%)", "Jojoba oil (3%)", "Avocado oil (3%)", "Cool-down phase::Vitamin E (1%)", "Essential oil (1%)"],
+    pasos: [["Melt", "Weigh everything except the cool-down phase and melt it in a water bath."], ["Cool", "Once melted, take it off the heat and let it cool."], ["Cool-down phase", "When it starts to set around the edges, add the cool-down phase."], ["Mould", "Pour into moulds and leave to set.", "24 h"]]
+  },
+  "aceite-capilar": {
+    titulo: "Scalp oil", descripcion: "An oil to moisturise and renew the scalp, with jojoba, castor, avocado and essential oils. Makes 25 g.",
+    nota: "From Vane Maia's notebook. According to the notebook, this kind of oil can help with dandruff, fungus and hair loss.",
+    facts: [["Recipe from", "Vane Maia"], ["Makes", "25 g"]],
+    ing: ["Jojoba oil (60%)", "Castor oil (20%)", "Avocado oil (17.5%)", "Vitamin E (1%)", "Rosemary essential oil (0.5%)", "Lavender essential oil (0.5%)", "Tea tree essential oil (0.5%)"],
+    pasos: [["Weigh and mix", "Weigh and mix all the ingredients."], ["Bottle", "Bottle in dark glass."]]
+  },
+  "tonico-hidrolatos": {
+    titulo: "Hydrosol hair tonic", descripcion: "A blend of rosemary, mint and lavender hydrosols for dandruff, growth, shine and softness.",
+    nota: "From Vane Maia's notebook.",
+    facts: [["Recipe from", "Vane Maia"]],
+    ing: ["Rosemary hydrosol", "Mint hydrosol", "Lavender hydrosol"],
+    pasos: [["Mix", "Mix the hydrosols in those proportions."]]
+  },
+  "tonico-bifasico": {
+    titulo: "Two-phase hair tonic", descripcion: "A two-phase spray for dry, frizzy hair, with rose hydrosol, hyaluronic acid, silk and jojoba. Makes 100 g.",
+    nota: "From Vane Maia's notebook. Use the 1% hyaluronic acid solution from this section. Germall Plus is a preservative.",
+    facts: [["Recipe from", "Vane Maia"], ["Makes", "100 g"]],
+    ing: ["Water phase::Distilled water", "Rose hydrosol", "1% hyaluronic acid solution", "Silk protein", "Panthenol", "Germall Plus", "Oil phase::Jojoba oil", "Vitamin E"],
+    pasos: [["Weigh", "Weigh the ingredients for each phase."], ["Combine", "Combine the water and oil phases."], ["Bottle", "Pour into a spray bottle. Shake before use."]]
+  },
+  "tonico-ancestral": {
+    titulo: "Ancestral hair tonic", descripcion: "An alcohol extract of rosemary, mint and cinchona bark, for dandruff, hair loss and brittle hair.",
+    nota: "From Vane Maia's notebook. Hair tonics are for treating problems beyond the normal wash routine. The herbs can be fresh or dried, chosen to suit the hair type.",
+    pendientes: ["How do you make the tincture? (which alcohol, how much herb and how long to steep?)"],
+    facts: [["Recipe from", "Vane Maia"]],
+    ing: ["Rosemary", "Mint", "Cinchona (bark)", "Alcohol"],
+    pasos: [["Make the tincture", "Make an alcohol extract of the herbs, like any tincture."], ["Bottle", "Pour into a spray bottle."], ["Apply", "Apply to the scalp with gentle circular massage."], ["Rinse out", "Wash it out with your usual shampoo.", "2 h later"]],
+    extras: [["If alcohol irritates you", [["Diluted", "Mix 30% extract with 70% distilled water and use it the same way."]]]]
+  },
+  "jarabe-base": {
+    titulo: "Herbal syrup (base)", descripcion: "The base formula to turn any herbal decoction into a syrup, with sugar or papelón.",
+    nota: "From Vane Maia's notebook. A decoction is a tea in which the herbs are simmered.",
+    facts: [["Recipe from", "Vane Maia"]],
+    ing: ["Herbal decoction, strained", "Sugar or papelón"],
+    pasos: [["Mix", "Mix the decoction with the sugar or papelón."], ["Cool and bottle", "Let it cool and bottle it. It can be kept in the fridge."]]
+  },
+  "tummy-tamer": {
+    titulo: "Tummy Tamer glycerite", descripcion: "A glycerine herbal extract, for digestive upsets, colds, flu and fever.",
+    nota: "From Vane Maia's notebook. The amounts are in parts: use the same measure (a tablespoon, say) for everything.",
+    facts: [["Recipe from", "Vane Maia"], ["Infuses", "4 weeks"]],
+    ing: ["Herbs::Chamomile", "Lemon balm", "Catnip", "Fennel seeds", "Peppermint", "Liquid::Glycerine", "Water"],
+    pasos: [["Herbs in the jar", "Fill the jar halfway with the herbs."], ["Mix the liquid", "Combine the glycerine and water."], ["Cover", "Pour the mixture over the herbs and mix well."], ["Infuse", "Close the jar and wait, shaking it often.", "4 weeks"], ["Strain and store", "Strain and store in a dark glass container."]]
+  },
+  "miel-menstrual": {
+    titulo: "Menstrual infused honey", descripcion: "Honey with spices and chamomile, meant to ease period pain.",
+    nota: "From Vane Maia's notebook.",
+    aviso: "It contains honey: don't give it to babies under 1 year old.",
+    pendientes: ["How do you take it, and how much? (a spoonful, in tea?)"],
+    facts: [["Recipe from", "Vane Maia"]],
+    ing: ["Crushed herbs (half the jar)::Turmeric", "Pepper", "Cloves", "Poppy seeds", "Chamomile", "Cinnamon", "The honey::Honey"],
+    pasos: [["The herbs", "Fill half the jar with the crushed herbs."], ["The honey", "Fill it to the top with honey."], ["Mix", "Mix well."], ["Warm very gently", "Warm it in a water bath over VERY low heat.", "10 min"], ["Store", "Wrap it in a cloth and put it away."]]
+  },
+  "bitter-digestivo": {
+    titulo: "Digestive bitter", descripcion: "An extract of chamomile, cardamom and dill in vodka, for after meals.",
+    nota: "From Vane Maia's notebook. Conversions: 0.5 oz ≈ 14 g, 0.1 oz ≈ 3 g, 5.25 oz ≈ 155 ml.",
+    aviso: "It contains alcohol: not for children, pregnant women or anyone who shouldn't drink alcohol.",
+    pendientes: ["How is it made and how long does it steep?", "How much do you take, and when?"],
+    facts: [["Recipe from", "Vane Maia"]],
+    ing: ["Chamomile", "Cardamom seeds", "Dill seeds", "Vodka"]
+  },
+  "te-despues-cena": {
+    titulo: "After-dinner tea", descripcion: "A digestive tea of chamomile, bee balm, orange peel and seeds.",
+    nota: "From Vane Maia's notebook.",
+    pendientes: ["How is it made? (how long to steep?)"],
+    facts: [["Recipe from", "Vane Maia"]],
+    ing: ["Chamomile", "Bee balm", "Orange peel", "Fennel, anise or cardamom seeds", "Water"]
+  },
+  "te-damian": {
+    titulo: "Damián's tea", descripcion: "A tea of ginger, turmeric, chamomile, fennel and coriander seeds, with honey and lemon.",
+    nota: "From Vane Maia's notebook.",
+    pendientes: ["How much of each ingredient?", "How is it made?"],
+    facts: [["Recipe from", "Vane Maia"]],
+    ing: ["Ginger", "Turmeric", "Chamomile", "Fennel seeds", "Coriander seeds", "Honey and lemon"]
   },
   "agua-arroz": {
     titulo: "Rice water fertiliser", descripcion: "A homemade fertiliser for misting plant leaves.",
@@ -2927,7 +3578,7 @@ const UI = {
     ingredientes: "Ingredientes", listos: (a, b) => `${a} de ${b} listos`, hint: "Toca cada ingrediente cuando lo tengas listo.",
     nPorciones: n => `${n} porciones`, recetaX: x => `Receta ×${x}`, tamano: "Tamaño de la receta",
     reducir: "Reducir", aumentar: "Aumentar",
-    pasos: "Pasos", hechos: (a, b) => `${a} de ${b} hechos`, resumenPasos: "Resumen de pasos", fotoPaso: t => `Foto del paso: ${t}`,
+    pasos: "Pasos", hechos: (a, b) => `${a} de ${b} hechos`, resumenPasos: "Resumen de pasos", fotoPaso: t => `Foto del paso: ${t}`, videoPaso: t => `Video del paso: ${t}. Toca para pausar o reproducir.`,
     video: "Míralo en video", videoSi: "Prepárala conmigo paso a paso.",
     videoNo: "Todavía no hemos grabado esta receta. Cuando la preparemos en casa, el video aparecerá aquí.",
     videoProx: "Video próximamente", videoDisp: "Video disponible", verVideo: "▶ Ver el video",
@@ -2954,7 +3605,7 @@ const UI = {
     ingredientes: "Ingredients", listos: (a, b) => `${a} of ${b} ready`, hint: "Tap each ingredient once you have it ready.",
     nPorciones: n => `Serves ${n}`, recetaX: x => `Recipe ×${x}`, tamano: "Recipe size",
     reducir: "Less", aumentar: "More",
-    pasos: "Steps", hechos: (a, b) => `${a} of ${b} done`, resumenPasos: "Steps overview", fotoPaso: t => `Step photo: ${t}`,
+    pasos: "Steps", hechos: (a, b) => `${a} of ${b} done`, resumenPasos: "Steps overview", fotoPaso: t => `Step photo: ${t}`, videoPaso: t => `Step video: ${t}. Tap to pause or play.`,
     video: "Watch the video", videoSi: "Cook it with me step by step.",
     videoNo: "We haven't filmed this recipe yet. When we make it at home, the video will appear here.",
     videoProx: "Video coming soon", videoDisp: "Video available", verVideo: "▶ Watch the video",
@@ -2971,7 +3622,7 @@ const t = k => UI[LANG][k];
 
 const LABELS = {
   "Todas": "All", "Panes": "Breads", "Dulces": "Sweets", "Platos fuertes": "Mains", "Cocina árabe": "Middle Eastern", "Desayunos": "Breakfast", "Sopas": "Soups", "Acompañantes": "Sides", "Pastas y salsas": "Pasta & sauces", "Pasapalos": "Starters & snacks", "Mamá": "Mum",
-  "Para la piel": "Skin care", "Hierbas medicinales": "Medicinal herbs", "Para las plantas": "For the garden", "Para la salud": "For health", "Fermenta": "Ferments", "Macera": "Infuses", "Dosis": "Dose",
+  "Para la piel": "Skin care", "Hierbas medicinales": "Medicinal herbs", "Para las plantas": "For the garden", "Para la salud": "For health", "Para el cuerpo": "For the body", "Para el cabello": "For hair", "Fermenta": "Ferments", "Macera": "Infuses", "Dosis": "Dose",
   "La familia": "Family", "Suegra": "My mother-in-law", "Fácil": "Easy", "Media": "Medium", "Difícil": "Hard",
   "Frecuencia": "How often", "Se deja": "Leave on"
 };
@@ -3002,7 +3653,7 @@ const UNIDADES = {
   bolsita: ["bolsita", "bolsitas", "small bag", "small bags"], botella: ["botella", "botellas", "bottle", "bottles"],
   frasquito: ["frasquito", "frasquitos", "small jar", "small jars"], copita: ["copita", "copitas", "small glass", "small glasses"],
   chorrito: ["chorrito", "chorritos", "splash", "splashes"],
-  dsp: ["cda de postre", "cdas de postre", "dsp", "dsp"], pizca: ["pizca", "pizcas", "pinch", "pinches"], ramita: ["ramita", "ramitas", "sprig", "sprigs"],
+  dsp: ["cda de postre", "cdas de postre", "dsp", "dsp"], pizca: ["pizca", "pizcas", "pinch", "pinches"], ramita: ["ramita", "ramitas", "sprig", "sprigs"], partes: ["parte", "partes", "part", "parts"],
   "al gusto": ["al gusto", "al gusto", "to taste", "to taste"], "sin medida": ["sin medida", "sin medida", "no amount given", "no amount given"],
   "por confirmar": ["por confirmar", "por confirmar", "to confirm", "to confirm"], "un poco": ["un poco", "un poco", "a little", "a little"]
 };
@@ -3073,8 +3724,19 @@ function fmt(n) {
 
 const tiempoDe = r => r.tiempoTexto || (r.tiempo ? tiempo(r.tiempo) : "");
 const porcDe = r => r.porcionesTexto || r.porciones || "";
+/* En pesos, volúmenes, gotas y porcentajes se muestran los decimales exactos (98,4 g; 0,13 g) */
+const EXACTAS = ["g", "kg", "ml", "l", "%", "gotas", "oz", "fl oz"];
+function fmtDec(n, k) {
+  const r = k === 1 || k === undefined ? 1000 : (n >= 10 ? 1 : 10);
+  const s = String(Math.round(n * r) / r);
+  return LANG === "en" ? s : s.replace(".", ",");
+}
 function cantidad(g, k) {
   if (g.c == null) return esc(unidad(g.u, false));
+  if (EXACTAS.includes(g.u)) {
+    const f = n => fmtDec(n, k), num = Array.isArray(g.c) ? `${f(g.c[0] * k)} ${LANG === "en" ? "to" : "a"} ${f(g.c[1] * k)}` : f(g.c * k);
+    return num + (g.u === "%" ? "%" : " " + esc(unidad(g.u, (Array.isArray(g.c) ? g.c[1] : g.c) * k !== 1)));
+  }
   const hi = Array.isArray(g.c) ? g.c[1] * k : g.c * k;
   const num = Array.isArray(g.c) ? `${fmt(g.c[0] * k)} ${LANG === "en" ? "to" : "a"} ${fmt(g.c[1] * k)}` : fmt(g.c * k);
   const u = g.u ? unidad(g.u, hi > 1) : "";
@@ -3096,7 +3758,7 @@ const xcards = items => `<div class="xgrid">${items.map(it => `<div class="xcard
 function avisoDe(r) {
   const A = AVISOS[LANG];
   let a = "";
-  if (r.categoria === "Para la piel") a = A.salud + A.piel;
+  if (["Para la piel", "Para el cuerpo", "Para el cabello"].includes(r.categoria)) a = A.salud + A.piel;
   if (r.categoria === "Hierbas medicinales" || r.categoria === "Para la salud") a = A.salud + A.hierbas;
   return r.aviso ? (a ? a + " " : "") + "<strong>" + esc(r.aviso) + "</strong>" : a;
 }
@@ -3271,7 +3933,7 @@ function renderDetail(base) {
             return `
             <button class="step" id="paso-${i}" data-p="${i}" aria-pressed="${ch.p.includes(i)}">
               <span class="num"><span aria-hidden="true">${p.e}</span><i>${i + 1}</i></span>
-              <span><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p>${(p.fotos || []).length ? `<span class="sfotos">${p.fotos.map(f => `<img src="${f}" alt="${esc(t("fotoPaso")(p.t))}" loading="lazy">`).join("")}</span>` : ""}</span>
+              <span><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p>${(p.fotos || []).length ? `<span class="sfotos">${p.fotos.map(f => `<img src="${f}" alt="${esc(t("fotoPaso")(p.t))}" loading="lazy">`).join("")}</span>` : ""}${p.video ? `<span class="svideo"><video src="${esc(p.video)}" poster="${esc(p.video.replace(/\.mp4$/, ".jpg"))}" muted loop playsinline preload="none" aria-label="${esc(t("videoPaso")(p.t))}"></video></span>` : ""}</span>
               ${tt ? `<span class="time">⏱ ${esc(tt)}</span>` : "<span></span>"}
             </button>`;
           }).join("")}
@@ -3307,7 +3969,12 @@ function renderDetail(base) {
   if (minus) minus.onclick = () => { state.servings[r.id] = Math.max(stepBy, s - stepBy); keep(() => renderDetail(base)); };
   if (plus) plus.onclick = () => { state.servings[r.id] = s + stepBy; keep(() => renderDetail(base)); };
   app.querySelectorAll("[data-i]").forEach(b => b.onclick = () => { toggle(ch.i, +b.dataset.i); keep(() => renderDetail(base)); });
-  app.querySelectorAll("[data-p]").forEach(b => b.onclick = () => { toggle(ch.p, +b.dataset.p); keep(() => renderDetail(base)); });
+  app.querySelectorAll("[data-p]").forEach(b => b.onclick = e => { const v = e.target.closest("video"); if (v) { v.paused ? v.play() : v.pause(); return; } toggle(ch.p, +b.dataset.p); keep(() => renderDetail(base)); });
+  const vids = app.querySelectorAll(".svideo video");
+  if (vids.length && "IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    const io = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) x.target.play().catch(() => {}); else x.target.pause(); }), { threshold: 0.5 });
+    vids.forEach(v => io.observe(v));
+  }
   app.querySelectorAll("[data-jump]").forEach(b => b.onclick = () => {
     document.getElementById("paso-" + b.dataset.jump).scrollIntoView({ behavior: "smooth", block: "center" });
   });
