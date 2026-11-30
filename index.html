@@ -47,9 +47,9 @@ img { max-width: 100%; }
 
 /* Barra superior */
 .top { border-bottom: 1px solid var(--line); background: var(--bg); position: sticky; top: 0; z-index: 5; padding-top: env(safe-area-inset-top); }
-.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; gap: 16px; }
-.brand { font-family: var(--display); font-size: 1.35rem; color: var(--green); text-decoration: none; font-weight: 600; }
-.brand small { display: block; font-family: var(--body); font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 84px; gap: 16px; }
+.brand { font-family: var(--display); font-size: 1.85rem; line-height: 1.1; color: var(--green); text-decoration: none; font-weight: 600; }
+.brand small { display: block; margin-top: 3px; font-family: var(--body); font-size: .9rem; letter-spacing: 0; text-transform: none; color: var(--muted); font-weight: 400; }
 .sections { display: flex; gap: 4px; background: var(--surface); border-radius: 999px; padding: 4px; }
 .sections a { text-decoration: none; color: var(--muted); font-size: .9rem; padding: 6px 14px; border-radius: 999px; }
 .sections a[aria-current="page"] { background: var(--green); color: #fff; }
@@ -209,8 +209,8 @@ footer { border-top: 1px solid var(--line); padding-top: 24px; padding-bottom: c
   .tags { border-radius: 18px; }
   .top .wrap { flex-wrap: wrap; height: auto; padding-top: 10px; padding-bottom: 10px; row-gap: 8px; }
   .right { width: 100%; justify-content: space-between; }
-  .brand { font-size: 1.12rem; white-space: nowrap; }
-  .brand small { font-size: .6rem; white-space: normal; letter-spacing: .05em; }
+  .brand { font-size: 1.55rem; white-space: nowrap; }
+  .brand small { font-size: .82rem; white-space: normal; }
   .sections a { padding: 6px 11px; font-size: .85rem; }
   .tabs { flex-wrap: nowrap; overflow-x: auto; gap: 18px; scrollbar-width: none; }
   .tabs::-webkit-scrollbar { display: none; }
@@ -1614,6 +1614,83 @@ const RECETAS = [
     pasos: [
       { e: "🔥", t: "Cocinar", d: "Pon todos los ingredientes al fuego hasta que la mezcla se cristalice…" }
     ]
+  },
+  {
+    id: "ajioli", titulo: "Ajioli (mayonesa de ajo)", categoria: "Aderezos", de: "Memeyita",
+    plato: "🧄", color: "#f3ecd0", dificultad: "Fácil",
+    descripcion: "Mayonesa de ajo hecha a mano, con una yema sancochada y otra cruda, limón y un toque de mostaza.",
+    nota: "Receta de Memeyita. La yema sancochada ayuda a que la mayonesa no se corte.",
+    aviso: "Lleva una yema cruda: no se recomienda para embarazadas, niños pequeños ni personas mayores o con defensas bajas. Usa huevos muy frescos y guárdalo en la nevera.",
+    ingredientes: [
+      { e: "🥚", n: "Yema de huevo sancochada", c: 1, u: "" },
+      { e: "🥚", n: "Yema de huevo cruda", c: 1, u: "" },
+      { e: "🧄", n: "Ajo (al gusto)", c: [3, 4], u: "diente" },
+      { e: "🫒", n: "Aceite (el necesario)", c: null, u: "al gusto" },
+      { e: "🧂", n: "Sal", c: null, u: "al gusto" },
+      { e: "🟡", n: "Mostaza", c: null, u: "al gusto" },
+      { e: "🍋", n: "Jugo de limón", c: 0.5, u: "limón" }
+    ],
+    pasos: [
+      { e: "🧄", t: "Hacer la pasta de ajo", d: "Machaca el ajo con la sal hasta hacer una pasta." },
+      { e: "🥚", t: "Agregar las yemas", d: "Agrega las dos yemas, la sancochada y la cruda, y mezcla." },
+      { e: "🌀", t: "Emulsionar", d: "Ve agregando el aceite poco a poco, sin dejar de mezclar, hasta que emulsione y tenga la consistencia de una mayonesa." },
+      { e: "🍋", t: "Terminar", d: "Agrega el jugo de limón y la mostaza, y mezcla. ¡Listo!" }
+    ]
+  },
+  {
+    id: "hallacas-sumito", video: "https://www.youtube.com/watch?v=Gty3zlme2mA", titulo: "Hallacas de Sumito Estévez", categoria: "Platos fuertes", de: "Sumito Estévez", fuente: "sumito",
+    plato: "🫔", color: "#d6ece6", dificultad: "Difícil", tiempoTexto: "2 días", porcionesTexto: "50 hallacas",
+    descripcion: "Las hallacas del chef venezolano Sumito Estévez: guiso de cerdo y gallina con marsala, balsámico y papelón, masa con grasa de tocino onotada y adornos medidos para cada hallaca.",
+    nota: "Los ingredientes son los de la receta de Sumito Estévez para 50 hallacas. Él explica la preparación en el video de abajo; los pasos de aquí son una guía según el orden de sus ingredientes.",
+    pendientes: ["Revisar los pasos y los tiempos con el video de Sumito (abajo).", "¿Cómo se amarran y cuánto tiempo se hierven?"],
+    ingredientes: [
+      { g: "Las carnes", e: "🐖", n: "Cerdo (cochino)", c: 2.5, u: "kg" },
+      { e: "🐔", n: "Gallinas de 2 kg cada una", c: 2, u: "" },
+      { g: "Guiso · sofrito", e: "🫒", n: "Aceite", c: 1, u: "taza" },
+      { e: "🧅", n: "Cebolla", c: 6, u: "taza" },
+      { e: "🥬", n: "Ajo porro (la parte blanca)", c: 4, u: "taza" },
+      { e: "🌱", n: "Cebollín (parte verde y blanca)", c: 2, u: "taza" },
+      { e: "🧄", n: "Dientes de ajo", c: 0.5, u: "taza" },
+      { e: "🫒", n: "Alcaparras", c: 0.5, u: "taza" },
+      { g: "Guiso · el resto", e: "🫑", n: "Pimentón rojo en cubitos", c: 4, u: "taza" },
+      { e: "🍅", n: "Tomate en cubitos", c: 4.5, u: "taza" },
+      { e: "🌶️", n: "Ajíes dulces, picaditos", c: 5, u: "" },
+      { e: "🌶️", n: "Ají picante, picadito", c: 1, u: "cdta" },
+      { e: "🥒", n: "Encurtidos", c: 250, u: "g" },
+      { e: "🍷", n: "Vino marsala", c: 2, u: "taza" },
+      { e: "🍶", n: "Vinagre balsámico", c: 0.75, u: "taza" },
+      { e: "🫙", n: "Salsa inglesa", c: 125, u: "ml" },
+      { e: "🟫", n: "Papelón", c: 250, u: "g" },
+      { e: "🌶️", n: "Pimentón dulce (paprika)", c: 1.5, u: "cda" },
+      { e: "⚫", n: "Pimienta negra recién molida", c: 1, u: "cda" },
+      { e: "🧂", n: "Sal", c: 3.5, u: "cda" },
+      { e: "🍲", n: "Caldo de gallina o pollo", c: 2, u: "taza" },
+      { e: "🟡", n: "Mostaza", c: 0.75, u: "taza" },
+      { g: "La masa", e: "🥓", n: "Tocino en cubitos", c: 2.5, u: "kg" },
+      { e: "💧", n: "Agua", c: 1.5, u: "taza" },
+      { e: "🧂", n: "Sal (para el tocino)", c: 2, u: "cdta" },
+      { e: "🟠", n: "Onoto en semilla", c: 1.5, u: "taza" },
+      { e: "🌽", n: "Harina de maíz precocida", c: 1750, u: "g" },
+      { e: "🧂", n: "Sal, aproximadamente", c: 3.5, u: "cdta" },
+      { e: "🍲", n: "Caldo de gallina o pollo", c: null, u: "al gusto" },
+      { e: "🐖", n: "Grasa de cerdo", c: 2.5, u: "taza" },
+      { g: "Los adornos", e: "🫑", n: "Pimentones asados", c: 1, u: "kg" },
+      { e: "🌰", n: "Almendras enteras peladas", c: 75, u: "g" },
+      { e: "🧅", n: "Cebolla en ruedas muy finas, remojada en agua", c: 500, u: "g" },
+      { e: "🫒", n: "Alcaparras pequeñas, remojadas para quitarles la sal", c: 125, u: "g" },
+      { e: "🫒", n: "Aceitunas verdes deshuesadas, pasadas por agua", c: 375, u: "g" },
+      { e: "🍇", n: "Pasas negras", c: 250, u: "g" }
+    ],
+    pasos: [
+      { e: "🍲", t: "Cocinar las carnes", d: "Cocina el cerdo y las gallinas hasta que estén blandos. Guarda el caldo: se usa en el guiso y en la masa." },
+      { e: "🔥", t: "Guiso: el sofrito", d: "Calienta el aceite y sofríe la cebolla, el ajo porro, el cebollín, el ajo y las alcaparras." },
+      { e: "🥘", t: "Guiso: el resto", d: "Agrega el pimentón, el tomate, los ajíes, los encurtidos, el marsala, el vinagre, la salsa inglesa, el papelón, las especias, la sal, el caldo y la mostaza. Incorpora las carnes picadas y deja cocinar hasta que el guiso espese." },
+      { e: "🥓", t: "Masa: derretir el tocino", d: "Cocina el tocino con el agua y la sal hasta que suelte la grasa." },
+      { e: "🟠", t: "Masa: el onoto", d: "Sofríe el onoto en esa grasa para teñirla y cuélala." },
+      { e: "🌽", t: "Masa: amasar", d: "Amasa la harina con la sal, el caldo, la grasa de cerdo y la grasa onotada hasta que quede suave." },
+      { e: "🫔", t: "Armar", d: "Extiende la masa sobre la hoja, pon el guiso y los adornos, envuelve y amarra." }
+    ],
+    extras: [{ titulo: "Adornos para cada hallaca", items: [{ e: "🫑", d: "2 tiras finas de pimentón asado" }, { e: "🌰", d: "2 almendras" }, { e: "🧅", d: "2 ruedas de cebolla" }, { e: "🫒", d: "8 alcaparras pequeñas" }, { e: "🫒", d: "2 aceitunas" }, { e: "🍇", d: "6 pasas" }] }]
   }
 ];
 
@@ -3791,6 +3868,23 @@ const TR_EN = {
     ing: ["Capsicums of several colours", "Water", "Sugar", "Vinegar"],
     pasos: [["Cook", "Cook all the ingredients until the mixture turns glossy and syrupy…"]]
   },
+  "ajioli": {
+    titulo: "Ajioli (garlic mayonnaise)",
+    descripcion: "Hand-made garlic mayonnaise with one hard-boiled and one raw yolk, lemon and a touch of mustard.",
+    nota: "Memeyita's recipe. The hard-boiled yolk helps keep the mayonnaise from splitting.",
+    aviso: "It contains a raw egg yolk: not recommended for pregnant women, young children, older people or anyone with low immunity. Use very fresh eggs and keep it in the fridge.",
+    ing: ["Hard-boiled egg yolk", "Raw egg yolk", "Garlic (to taste)", "Oil (as much as needed)", "Salt", "Mustard", "Lemon juice"],
+    pasos: [["Make the garlic paste", "Crush the garlic with the salt into a paste."], ["Add the yolks", "Add both yolks, the hard-boiled one and the raw one, and mix."], ["Emulsify", "Add the oil little by little, mixing constantly, until it emulsifies and has the texture of mayonnaise."], ["Finish", "Add the lemon juice and mustard, and mix. Done!"]]
+  },
+  "hallacas-sumito": {
+    titulo: "Sumito Estévez's hallacas", porcionesTexto: "50 hallacas", tiempoTexto: "2 days",
+    descripcion: "Hallacas by Venezuelan chef Sumito Estévez: a pork and hen stew with marsala, balsamic and papelón, a dough made with annatto-tinted bacon fat, and garnishes measured for each hallaca.",
+    nota: "The ingredients are from Sumito Estévez's recipe for 50 hallacas. He explains the method in the video below; the steps here are a guide based on the order of his ingredients.",
+    pendientes: ["Check the steps and timings against Sumito's video (below).", "How are they tied, and how long are they boiled?"],
+    ing: ["The meats::Pork", "Boiling hens, 2 kg each", "Guiso · sofrito::Oil", "Onion", "Leek (white part)", "Spring onions (green and white parts)", "Garlic cloves", "Capers", "Guiso · the rest::Diced red capsicum", "Diced tomato", "Sweet peppers (ají dulce), finely chopped", "Hot chilli, finely chopped", "Pickled vegetables", "Marsala", "Balsamic vinegar", "Worcestershire sauce", "Papelón (panela)", "Paprika", "Freshly ground black pepper", "Salt", "Hen or chicken stock", "Mustard", "The dough::Diced slab bacon", "Water", "Salt (for the bacon)", "Annatto seeds", "Pre-cooked cornmeal", "Salt, roughly", "Hen or chicken stock", "Pork fat", "The garnishes::Roasted capsicums", "Whole blanched almonds", "Onion in very thin rings, soaked in water", "Small capers, soaked to remove the salt", "Pitted green olives, rinsed", "Raisins"],
+    pasos: [["Cook the meats", "Cook the pork and hens until tender. Keep the stock: it goes into the stew and the dough."], ["Stew: the sofrito", "Heat the oil and sauté the onion, leek, spring onion, garlic and capers."], ["Stew: the rest", "Add the capsicum, tomato, peppers, pickles, marsala, vinegar, Worcestershire, papelón, spices, salt, stock and mustard. Stir in the chopped meats and cook until the stew thickens."], ["Dough: render the bacon", "Cook the bacon with the water and salt until it renders its fat."], ["Dough: the annatto", "Fry the annatto seeds in that fat to colour it, then strain."], ["Dough: knead", "Knead the cornmeal with the salt, stock, pork fat and annatto fat until smooth."], ["Assemble", "Spread the dough on the leaf, add the stew and garnishes, wrap and tie."]],
+    extras: [["Garnishes for each hallaca", [[, "2 thin strips of roasted capsicum"], [, "2 almonds"], [, "2 onion rings"], [, "8 small capers"], [, "2 olives"], [, "6 raisins"]]]]
+  },
   "agua-arroz": {
     titulo: "Rice water fertiliser", descripcion: "A homemade fertiliser for misting plant leaves.",
     facts: [["How often", "Up to twice a week"]],
@@ -3899,7 +3993,7 @@ const UI = {
     nPorciones: n => `${n} porciones`, recetaX: x => `Receta ×${x}`, tamano: "Tamaño de la receta",
     reducir: "Reducir", aumentar: "Aumentar",
     pasos: "Pasos", hechos: (a, b) => `${a} de ${b} hechos`, resumenPasos: "Resumen de pasos", fotoPaso: t => `Foto del paso: ${t}`, videoPaso: t => `Video del paso: ${t}. Toca para pausar o reproducir.`,
-    video: "Míralo en video", videoSi: "Prepárala conmigo paso a paso.",
+    video: "Míralo en video", videoSi: "Prepárala conmigo paso a paso.", videoChef: c => `Mira cómo la prepara ${c}, paso a paso.`,
     videoNo: "Todavía no hemos grabado esta receta. Cuando la preparemos en casa, el video aparecerá aquí.",
     videoProx: "Video próximamente", videoDisp: "Video disponible", verVideo: "▶ Ver el video",
     recetaFamilia: "🏡 Receta de familia",
@@ -3927,7 +4021,7 @@ const UI = {
     nPorciones: n => `Serves ${n}`, recetaX: x => `Recipe ×${x}`, tamano: "Recipe size",
     reducir: "Less", aumentar: "More",
     pasos: "Steps", hechos: (a, b) => `${a} of ${b} done`, resumenPasos: "Steps overview", fotoPaso: t => `Step photo: ${t}`, videoPaso: t => `Step video: ${t}. Tap to pause or play.`,
-    video: "Watch the video", videoSi: "Cook it with me step by step.",
+    video: "Watch the video", videoSi: "Cook it with me step by step.", videoChef: c => `Watch ${c} make it, step by step.`,
     videoNo: "We haven't filmed this recipe yet. When we make it at home, the video will appear here.",
     videoProx: "Video coming soon", videoDisp: "Video available", verVideo: "▶ Watch the video",
     recetaFamilia: "🏡 Family recipe",
@@ -3952,17 +4046,19 @@ const LABELS_ES = { "Suegra": "Mi suegra" };
 const lbl = s => LANG === "en" ? (LABELS[s] || s) : (LABELS_ES[s] || s);
 
 const FUENTES = {
-  scannone: { chef: "Armando Scannone", es: "Adaptada de una receta de Armando Scannone", en: "Adapted from a recipe by Armando Scannone" }
+  scannone: { chef: "Armando Scannone", es: "Adaptada de una receta de Armando Scannone", en: "Adapted from a recipe by Armando Scannone" },
+  sumito: { chef: "Sumito Estévez", es: "Receta de Sumito Estévez", en: "Recipe by Sumito Estévez" }
 };
 const PERSONAS = {
   "Memeyita": { e: "🌷", es: "Mamá", en: "Mum", c: "#ffd9e4", a: "#ff6f9a", tx: "#a3214b" },
   "La familia": { e: "🏡", es: "Recetas de casa", en: "Home recipes", c: "#fff0bf", a: "#ffb81f", tx: "#8a5a00" },
   "Caroline": { e: "☕", es: "Suegra", en: "Mother-in-law", c: "#e6ddff", a: "#8b6cff", tx: "#4b2fb0" },
   "Armando Scannone": { e: "📖", es: "Chef venezolano", en: "Venezuelan chef", c: "#d3ecff", a: "#3d9cf0", tx: "#135a96" },
+  "Sumito Estévez": { e: "👨‍🍳", es: "Chef venezolano", en: "Venezuelan chef", c: "#cdf1ea", a: "#13a08f", tx: "#0b5d53" },
   "Vane Maia": { e: "🌻", es: "Amiga", en: "Friend", c: "#d4f4dd", a: "#22b35e", tx: "#14653a" },
   "Tía Piera": { e: "🌺", es: "Tía", en: "Aunt", c: "#ffe1cc", a: "#ff7a2f", tx: "#9a3d00" }
 };
-const ORDEN_PERSONAS = ["Memeyita", "Tía Piera", "La familia", "Caroline", "Armando Scannone", "Vane Maia"];
+const ORDEN_PERSONAS = ["Memeyita", "Tía Piera", "La familia", "Caroline", "Armando Scannone", "Sumito Estévez", "Vane Maia"];
 const fuenteDe = r => r.fuente && FUENTES[r.fuente];
 
 /* Unidades: clave → [singular ES, plural ES, singular EN, plural EN] */
@@ -4280,7 +4376,7 @@ function renderDetail(base) {
             : `<div class="vbox"><div><div class="play" aria-hidden="true">▶</div>${r.video ? t("videoDisp") : t("videoProx")}</div></div>`}
           <div>
             <h2 id="h-video" style="font-size:1.6rem">${t("video")}</h2>
-            <p style="color:var(--muted);max-width:42ch">${r.video ? t("videoSi") : t("videoNo")}</p>
+            <p style="color:var(--muted);max-width:42ch">${r.video ? (fuenteDe(r) ? t("videoChef")(fuenteDe(r).chef) : t("videoSi")) : t("videoNo")}</p>
             ${r.video ? `<a class="btn" href="${esc(r.video)}" target="_blank" rel="noopener">${t("verVideo")}</a>` : ""}
           </div>
         </div>
