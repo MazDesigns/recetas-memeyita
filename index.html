@@ -1367,6 +1367,253 @@ const RECETAS = [
       pasos: [["Hacer la mezcla", "Mezcla los ingredientes a mano con una cuchara de madera, añadiendo la leche poco a poco hasta que la masa tenga el espesor justo."]]
     },
     video: ""
+  },
+  {
+    id: "hallacas-piera", titulo: "Hallacas espléndidas de Mercedes", categoria: "Platos fuertes", de: "Tía Piera",
+    plato: "🫔", color: "#dfe5c8",
+    descripcion: "Una receta antigua de hallacas, de una tal Mercedes M., que guardaba la tía Piera en fotocopia: carnes, aliños con manteca onotada, maíz en grano y hojas bien escogidas. Rinde 42 hallacas y 44 bollos.",
+    nota: "De unas hojas fotocopiadas que guardaba la tía Piera; arriba dice “Hallacas (Mercedes M.)… ¡Espléndidas!”. La copia está muy borrosa y se corta antes de la masa y del armado. Al lado de algunas cantidades hay notas a lápiz: “3 pollos” junto a la gallina, “2½” junto al puerco y “3 kg” junto a la falda.",
+    pendientes: ["Faltan las hojas siguientes: cómo se hace la masa y cómo se arman, amarran y hierven las hallacas.", "El guiso se corta en “…y probamos la”. ¿Cómo sigue?", "¿Las notas a lápiz (3 pollos, 2½ kg de puerco, 3 kg de falda) son las cantidades nuevas?", "En la lista dice “4 pimentones picados” o “picantes”: ¿cuál es?", "Alcaparras, aceitunas y pasas: ¿½ kg o ¼ kg de cada una?", "El “¡OJO!” del maíz está borroso: ¿cuánta agua se le echa para cortar la cocción y qué quiere decir “que falten 4 dedos del borde”?", "El tocino aparece dos veces (½ kg en cada lista): ¿es 1 kg en total?", "Las hojas no van en orden y los números se repiten: ¿las carnes se ablandan el primer día y se pican el segundo?"],
+    dificultad: "Difícil", tiempoTexto: "2 días", porcionesTexto: "42 hallacas y 44 bollos",
+    ingredientes: [
+      { g: "Las carnes", e: "🐔", n: "Gallina (a lápiz: 3 pollos)", c: 1300, u: "g" },
+      { e: "🐖", n: "Puerco (a lápiz: 2½)", c: 1, u: "kg" },
+      { e: "🥩", n: "Falda de res (a lápiz: 3 kg)", c: 1, u: "kg" },
+      { e: "🍖", n: "Jamón serrano", c: 0.5, u: "kg" },
+      { e: "🥓", n: "Tocino", c: 0.5, u: "kg" },
+      { e: "🥓", n: "Tocino (aparece otra vez en la segunda lista)", c: 0.5, u: "kg" },
+      { g: "La masa", e: "🌽", n: "Maíz en grano", c: 3, u: "kg" },
+      { e: "🐖", n: "Manteca", c: 1, u: "kg" },
+      { e: "🧈", n: "Mantequilla", c: 0.5, u: "kg" },
+      { e: "🟠", n: "Onoto en semilla", c: 3, u: "bolsita" },
+      { g: "Los aliños", e: "🍅", n: "Tomates", c: 2, u: "kg" },
+      { e: "🫑", n: "Pimentones pelados", c: 3, u: "" },
+      { e: "🫑", n: "Pimentones picados (o picantes, por confirmar)", c: 4, u: "" },
+      { e: "🧅", n: "Cebollas", c: 1, u: "kg" },
+      { e: "🧄", n: "Ajo", c: 2, u: "cabeza" },
+      { e: "🌱", n: "Cebollines", c: 6, u: "" },
+      { e: "🌿", n: "Compuesto (ramo de hierbas)", c: 1, u: "ramo" },
+      { e: "🌶️", n: "Ají y comino", c: null, u: "al gusto" },
+      { e: "🍷", n: "Vino", c: null, u: "al gusto" },
+      { g: "Los adornos", e: "🥒", n: "Encurtidos en mostaza", c: 1, u: "pote" },
+      { e: "🫒", n: "Alcaparras, aceitunas y pasas (de cada una)", c: 0.25, u: "kg" },
+      { e: "🥚", n: "Huevos (1½ docena)", c: 18, u: "" },
+      { g: "Las hojas", e: "🍃", n: "Hojas de plátano, brillantes y tiernas", c: 7, u: "kg" }
+    ],
+    pasos: [
+      { e: "🍃", t: "Dividir las hojas", d: "Abre cada hoja bien extendida y busca sus rasgaduras: por ahí metes la uña y la vas rasgando en pedazos. Los mejores cuadros, blandos y suaves, son para extender la masa (la base). Otros cuadros son para envolver. Unos cuadritos más pequeños son para una capa menor de masa que va como tapa. Y aparte, las tiras para los fajines.", tt: "Día 1" },
+      { e: "🫧", t: "Lavar y guardar las hojas", d: "Lava las hojas ya divididas en agua tibia, déjalas bien limpias, sécalas y ordénalas por tamaño. Guárdalas en la nevera, en la última repisa sobre las gavetas (quitando la última bandeja)." },
+      { e: "🥚", t: "Cocinar los huevos", d: "Pon a cocinar los huevos." },
+      { e: "🌽", t: "Sancochar el maíz", d: "Pon el maíz a sancochar en una cazuela grande, porque crece mucho. Retíralo del fuego cuando el grano esté blanco pero el corazón todavía duro (duro, pero no mucho)." },
+      { e: "❄️", t: "¡Ojo! Cortar la cocción", d: "En este punto hay que enfriar todo el maíz sancochado para “pasmar” la cocción. Según la hoja (muy borrosa), se le echa una pailita de unas dos tazas de agua y el grano la absorbe; así, al molerlo, la masa queda más blandita." },
+      { e: "🧅", t: "Preparar cebollas, ajos y tomates", d: "Pon en agua las cebollas, los ajos y los pimentones. Pela los ajos. Pela las cebollas dentro del agua tibia y córtalas por el ecuador: los anillos grandes de afuera van a una fuente y el corazón se pica para el aliño. Corta los tomates por la mitad, exprímelos en un colador sin deformarlos para sacarles el jugo, y córtalos en cuadritos." },
+      { e: "🫑", t: "Preparar los pimentones", d: "Para el aliño, córtalos en tiras delgadas y luego en trocitos. Para adornar, úntalos con manteca, tuéstalos sobre la parrilla a fuego bajo hasta que suelten la piel, pélalos, córtalos en tiritas y guárdalos en un frasco de vidrio tapado." },
+      { e: "🔥", t: "Sofreír el aliño", d: "Machaca los ajos pelados en el mortero. Derrite ¼ kg de manteca con el onoto en semilla para que se pinte. Junta ahí el ajo, la cebolla y el pimentón, a fuego mediano, solo hasta que la cebolla se ponga transparente, sin dejar que se cocine más. ¡Esto es importante! Aliña con sal, comino y pimienta o ají picante." },
+      { e: "🥣", t: "Reservar el aliño", d: "Guarda la salsa de aliños en la cazuela grande. De aquí sale la manteca onotada ya aliñada para la masa del maíz. La mitad se reserva para el otro día." },
+      { e: "🍲", t: "Ablandar las carnes", d: "Si tienes una olla grande, pon todas las carnes juntas: falda, puerco, tocino y gallina. Si no, en ollas aparte. Con sal, bastante agua, cebollín, pimentón, ajos, perejil y compuesto, ablándalas sin que se recocinen (la gallina tarda más). Guarda los caldos en el congelador y las carnes en una bandeja en la nevera." },
+      { e: "🍖", t: "Picar el jamón", d: "Pica el jamón en tiritas y guárdalo en un frasco de vidrio tapado." },
+      { e: "🌽", t: "Moler el maíz", d: "A primera hora, muele el maíz bien suave.", tt: "Día 2" },
+      { e: "🔪", t: "Picar las carnes", d: "El puerco en cubos de 1 o 2 cm. El tocino en tiras de 2 o 3 cm de largo y 1 de ancho. La falda y la gallina en cubitos, menos la pechuga, que se corta en tiras largas para adornar." },
+      { e: "🥘", t: "Hacer el guiso", d: "Echa todas las carnes picadas (sin la pechuga) en la mitad del aliño sofrito y remueve bien. Añade más o menos la mitad del caldo, comino, vino al gusto y alcaparras. Deja dar un hervor pequeño y prueba… (la hoja se corta aquí)." }
+    ]
+  },
+  {
+    id: "antipasto-piera", titulo: "Antipasto", categoria: "Pasapalos", de: "Tía Piera",
+    plato: "🐟", color: "#f3dccb",
+    descripcion: "Antipasto venezolano de atún y sardinas con zanahoria, coliflor, cebolla, pimentón y aceitunas, cocinado en una salsa agridulce de tomate.",
+    nota: "Del cuaderno de la tía Piera. Se come frío, con galletas o pan.",
+    pendientes: ["¿Son 500 g de cada vegetal o 500 g en total?", "El pepino está en la lista pero no en la preparación: ¿cuándo se agrega?", "¿Cuánto tiempo se cocina más o menos?"],
+    dificultad: "Fácil",
+    ingredientes: [
+      { e: "🐟", n: "Atún (unas 3 latas)", c: 0.5, u: "kg" },
+      { e: "🐟", n: "Sardinas en salsa de tomate", c: 1, u: "lata" },
+      { e: "🥕", n: "Zanahoria, coliflor, cebolla, pepino y pimentón", c: 500, u: "g" },
+      { e: "🫒", n: "Aceitunas", c: 100, u: "g" },
+      { e: "🍅", n: "Pasta de tomate", c: 1, u: "taza" },
+      { e: "🍅", n: "Salsa de tomate", c: 1, u: "taza" },
+      { e: "🍶", n: "Vinagre", c: 2, u: "taza" },
+      { e: "🫒", n: "Aceite", c: 2, u: "taza" },
+      { e: "🍬", n: "Azúcar", c: 0.75, u: "taza" },
+      { e: "🧂", n: "Sal", c: 3, u: "cdta" }
+    ],
+    pasos: [
+      { e: "🔥", t: "Calentar los líquidos", d: "Pon el vinagre y el aceite en una olla a fuego bajo." },
+      { e: "🥕", t: "Agregar los vegetales", d: "Ve metiendo en la olla la zanahoria, la coliflor, el pimentón, la cebolla y las aceitunas, todo cortado en rueditas." },
+      { e: "🐟", t: "Atún y sardinas", d: "Después agrega el atún, las sardinas, la sal y el azúcar." },
+      { e: "🍅", t: "Las salsas", d: "Por último, la salsa y la pasta de tomate. Deja cocinar hasta que no quede muy líquido." }
+    ]
+  },
+  {
+    id: "quesillo-piera", titulo: "Quesillo de la tía Piera", categoria: "Dulces", de: "Tía Piera",
+    plato: "🍮", color: "#f6e0b0",
+    descripcion: "Quesillo de leche condensada con un toque de leche en polvo y vainilla, sobre caramelo.",
+    nota: "Del cuaderno de la tía Piera. El cuaderno solo trae los ingredientes.",
+    pendientes: ["¿Cómo se prepara? (¿se licúa todo?)", "¿Cuánto tiempo y a qué temperatura? ¿Al baño María, en el horno o en la olla de presión?"],
+    dificultad: "Media",
+    ingredientes: [
+      { g: "El quesillo", e: "🥫", n: "Leche condensada", c: 1, u: "lata" },
+      { e: "💧", n: "Agua", c: 1, u: "taza" },
+      { e: "🥛", n: "Leche en polvo", c: 4, u: "cda" },
+      { e: "🥚", n: "Huevos", c: 5, u: "" },
+      { e: "🍦", n: "Vainilla", c: 3, u: "gotas" },
+      { g: "El caramelo", e: "🍬", n: "Azúcar", c: 1, u: "taza" },
+      { e: "💧", n: "Agua", c: 0.5, u: "taza" }
+    ]
+  },
+  {
+    id: "calabacin-vinagreta", titulo: "Calabacín a la vinagreta", categoria: "Acompañantes", de: "Tía Piera",
+    plato: "🥒", color: "#dcebc9",
+    descripcion: "Rebanadas de calabacín escaldadas en vinagre y bañadas con una salsa licuada de ajo, albahaca, perejil y cilantro.",
+    nota: "Del cuaderno de la tía Piera.",
+    dificultad: "Fácil", tiempoTexto: "6 h aprox.",
+    ingredientes: [
+      { g: "Los calabacines", e: "🥒", n: "Calabacines", c: null, u: "sin medida" },
+      { e: "🧂", n: "Sal", c: null, u: "al gusto" },
+      { g: "El agua de vinagre", e: "🍶", n: "Vinagre", c: 1, u: "partes" },
+      { e: "💧", n: "Agua", c: 2, u: "partes" },
+      { g: "La salsa", e: "🧄", n: "Ajo", c: null, u: "al gusto" },
+      { e: "🌿", n: "Albahaca", c: null, u: "al gusto" },
+      { e: "🌿", n: "Perejil", c: null, u: "al gusto" },
+      { e: "🌿", n: "Cilantro", c: null, u: "al gusto" },
+      { e: "🫒", n: "Aceite", c: null, u: "al gusto" },
+      { e: "⚫", n: "Pimienta y sal", c: null, u: "al gusto" }
+    ],
+    pasos: [
+      { e: "🔪", t: "Cortar y salar", d: "Corta los calabacines en rebanadas delgadas, ponles sal y un peso encima.", tt: "4 h o más" },
+      { e: "🔥", t: "Hervir el agua de vinagre", d: "Pon a hervir una parte de vinagre por dos de agua. Cuando hierva, apaga el fuego." },
+      { e: "🥒", t: "Dejar en remojo", d: "Mete los calabacines en esa agua caliente y déjalos ahí.", tt: "2 h aprox." },
+      { e: "🌀", t: "Hacer la salsa", d: "Escúrrelos. Licúa el ajo, la albahaca, el perejil, el cilantro, el aceite, la pimienta y la sal, y vierte la salsa sobre los calabacines." }
+    ]
+  },
+  {
+    id: "berenjenas-vinagreta", titulo: "Berenjenas a la vinagreta", categoria: "Acompañantes", de: "Tía Piera",
+    plato: "🍆", color: "#e6dcef",
+    descripcion: "Tiras de berenjena desaguadas con sal, escaldadas en vinagre y aliñadas con ajo, orégano y aceite.",
+    nota: "Del cuaderno de la tía Piera.",
+    pendientes: ["¿Cuánto tiempo se dejan las berenjenas en el agua de vinagre?"],
+    dificultad: "Fácil",
+    ingredientes: [
+      { g: "Las berenjenas", e: "🍆", n: "Berenjenas", c: null, u: "sin medida" },
+      { e: "🧂", n: "Sal (bastante)", c: null, u: "al gusto" },
+      { g: "El agua de vinagre", e: "💧", n: "Agua", c: 2, u: "partes" },
+      { e: "🍶", n: "Vinagre", c: 1, u: "partes" },
+      { g: "Para aliñar", e: "🧄", n: "Ajo", c: null, u: "al gusto" },
+      { e: "🌿", n: "Orégano", c: null, u: "al gusto" },
+      { e: "⚫", n: "Pimienta y sal", c: null, u: "al gusto" },
+      { e: "🫒", n: "Aceite", c: null, u: "al gusto" }
+    ],
+    pasos: [
+      { e: "🔪", t: "Cortar y salar", d: "Corta las berenjenas en tiras y ponlas en un colador con bastante sal y un peso encima.", tt: "4 h o más" },
+      { e: "🔥", t: "Hervir el agua de vinagre", d: "Pon a hervir dos partes de agua por una de vinagre. Cuando rompa a hervir, apaga el fuego." },
+      { e: "🍽️", t: "Sumergir", d: "Mete las berenjenas y ponles un plato encima para que se mantengan sumergidas." },
+      { e: "🫒", t: "Exprimir y aliñar", d: "Luego exprímelas y aliña con ajo, orégano, pimienta, sal y aceite." }
+    ]
+  },
+  {
+    id: "pay-queso-naranja", titulo: "Pay de queso y naranja", categoria: "Dulces", de: "Tía Piera",
+    plato: "🍊", color: "#fbe0bf",
+    descripcion: "Base de galletas María, relleno de requesón con naranja y un merengue por encima.",
+    nota: "Del cuaderno de la tía Piera. Las yemas van en el relleno y las claras en el merengue.",
+    pendientes: ["“1½ galletas María”: ¿son 1½ paquetes?", "¿Cómo se prepara la base? (¿se trituran las galletas con la mantequilla derretida? ¿se hornea antes?)"],
+    dificultad: "Media", tiempoTexto: "40 min de horno",
+    ingredientes: [
+      { g: "La base", e: "🍪", n: "Galletas María (por confirmar)", c: 1.5, u: "paq" },
+      { e: "🧈", n: "Mantequilla", c: 100, u: "g" },
+      { g: "El relleno", e: "🧀", n: "Requesón o ricotta", c: 300, u: "g" },
+      { e: "🥚", n: "Yemas", c: 3, u: "" },
+      { e: "🍊", n: "Naranjas (el jugo)", c: 2, u: "" },
+      { e: "🍬", n: "Azúcar", c: 100, u: "g" },
+      { e: "🍦", n: "Vainilla", c: null, u: "al gusto" },
+      { g: "El merengue", e: "🥚", n: "Claras", c: 3, u: "" },
+      { e: "🍬", n: "Azúcar (no rebosadas)", c: 7, u: "cda" }
+    ],
+    pasos: [
+      { e: "🍪", t: "La base", d: "Prepara la base de galletas en el molde." },
+      { e: "🌀", t: "El relleno", d: "Mezcla todos los ingredientes del relleno y viértelo en el molde." },
+      { e: "🔥", t: "Hornear", d: "Hornea a 180 °C.", tt: "30 min aprox." },
+      { e: "🥚", t: "El merengue", d: "Bate las 3 claras con las 7 cucharadas de azúcar hasta hacer un merengue." },
+      { e: "🎂", t: "Decorar y dorar", d: "Pon el merengue sobre el pay con la manga pastelera y hornéalo un poco más.", tt: "10 min" }
+    ]
+  },
+  {
+    id: "pay-queso-piera", titulo: "Pay de queso", categoria: "Dulces", de: "Tía Piera",
+    plato: "🍰", color: "#f5e3cf",
+    descripcion: "Pay de queso crema sobre base de galletas María, con mermelada por encima.",
+    nota: "Del cuaderno de la tía Piera.",
+    pendientes: ["¿A qué temperatura se hornea?", "“1 queso crema grande”: ¿de cuántos gramos?"],
+    dificultad: "Fácil", tiempoTexto: "50 min de horno",
+    ingredientes: [
+      { g: "La base", e: "🍪", n: "Galletas María trituradas", c: 1.5, u: "taza" },
+      { e: "🧈", n: "Margarina derretida", c: 0.333, u: "taza" },
+      { e: "🍬", n: "Azúcar", c: 0.25, u: "taza" },
+      { g: "La crema", e: "🧀", n: "Queso crema grande", c: 1, u: "" },
+      { e: "🥚", n: "Huevos", c: 2, u: "" },
+      { e: "🍬", n: "Azúcar", c: 0.333, u: "taza" },
+      { e: "🍦", n: "Vainilla", c: null, u: "al gusto" },
+      { g: "Para terminar", e: "🍓", n: "Mermelada", c: null, u: "al gusto" }
+    ],
+    pasos: [
+      { e: "🍪", t: "La base", d: "Mezcla las galletas, la margarina y el azúcar, cubre el molde y hornea hasta que dore.", tt: "5 min aprox." },
+      { e: "🌀", t: "La crema", d: "Licúa el queso crema, los huevos, el azúcar y la vainilla." },
+      { e: "🔥", t: "Hornear", d: "Vierte la crema sobre la base y hornea.", tt: "40 a 45 min" },
+      { e: "🍓", t: "La mermelada", d: "Cuando se enfríe, cúbrelo con mermelada." }
+    ]
+  },
+  {
+    id: "aderezo-cesar", titulo: "Aderezo para ensalada César", categoria: "Aderezos", de: "Tía Piera",
+    plato: "🥗", color: "#e8edcc",
+    descripcion: "Aderezo emulsionado de yemas, limón y anchoas, con el aceite en hilo.",
+    nota: "Del cuaderno de la tía Piera.",
+    aviso: "Lleva yemas crudas: no se recomienda para embarazadas, niños pequeños ni personas mayores o con defensas bajas. Usa huevos muy frescos y guárdalo en la nevera.",
+    pendientes: ["“½ de aceite”: ¿es ½ taza?", "¿En qué momento va el ajo?"],
+    dificultad: "Fácil",
+    ingredientes: [
+      { e: "🥚", n: "Yemas de huevo", c: 2, u: "" },
+      { e: "🍋", n: "Jugo de limón", c: 0.5, u: "limón" },
+      { e: "🐟", n: "Filetes de anchoa", c: 3, u: "" },
+      { e: "🧄", n: "Ajo", c: 1, u: "diente" },
+      { e: "🫒", n: "Aceite (por confirmar)", c: 0.5, u: "taza" }
+    ],
+    pasos: [
+      { e: "🥣", t: "Mezclar", d: "Mezcla las yemas con el jugo de limón y las anchoas." },
+      { e: "🌀", t: "Emulsionar", d: "Deja caer el aceite en un hilo mientras bates sin parar." }
+    ]
+  },
+  {
+    id: "vinagreta-piera", titulo: "Vinagreta", categoria: "Aderezos", de: "Tía Piera",
+    plato: "🫙", color: "#eef0cf",
+    descripcion: "Vinagreta suave con un toque de azúcar y mostaza, y cilantro picadito si te gusta.",
+    nota: "Del cuaderno de la tía Piera.",
+    dificultad: "Fácil",
+    ingredientes: [
+      { e: "🫒", n: "Aceite", c: 0.333, u: "taza" },
+      { e: "🍶", n: "Vinagre", c: 4, u: "cda" },
+      { e: "💧", n: "Agua", c: 6, u: "cda" },
+      { e: "🍬", n: "Azúcar", c: 1.5, u: "cda" },
+      { e: "🧂", n: "Sal", c: 1, u: "cdta" },
+      { e: "🟡", n: "Mostaza", c: 0.5, u: "cdta" },
+      { e: "🌿", n: "Cilantro picadito", c: null, u: "al gusto" }
+    ],
+    pasos: [
+      { e: "🌀", t: "Mezclar", d: "Mezcla bien todos los ingredientes. Si quieres, agrégale cilantro picadito." }
+    ]
+  },
+  {
+    id: "arlequin", titulo: "Arlequín (dulce de pimentones)", categoria: "Aderezos", de: "Tía Piera",
+    plato: "🌈", color: "#fbe2c9",
+    descripcion: "Pimentones de varios colores cocinados en almíbar con vinagre, hasta que se cristalizan.",
+    nota: "Del cuaderno de la tía Piera. La foto corta la página: falta el final de la preparación.",
+    pendientes: ["Falta el final de la hoja: ¿cómo termina la preparación?", "¿Cómo se cortan los pimentones?"],
+    dificultad: "Fácil",
+    ingredientes: [
+      { e: "🫑", n: "Pimentones de varios colores", c: 5, u: "" },
+      { e: "💧", n: "Agua", c: 1, u: "taza" },
+      { e: "🍬", n: "Azúcar", c: 1, u: "taza" },
+      { e: "🍶", n: "Vinagre", c: 1, u: "taza" }
+    ],
+    pasos: [
+      { e: "🔥", t: "Cocinar", d: "Pon todos los ingredientes al fuego hasta que la mezcla se cristalice…" }
+    ]
   }
 ];
 
@@ -3471,6 +3718,79 @@ const TR_EN = {
     facts: [["Recipe from", "Vane Maia"]],
     ing: ["Ginger", "Turmeric", "Chamomile", "Fennel seeds", "Coriander seeds", "Honey and lemon"]
   },
+  "hallacas-piera": {
+    titulo: "Mercedes' splendid hallacas", descripcion: "An old hallaca recipe from a certain Mercedes M., kept by Aunt Piera as a photocopy: meats, a sofrito with annatto lard, home-cooked corn and carefully chosen leaves. Makes 42 hallacas and 44 bollos.",
+    nota: "From photocopied pages Aunt Piera kept; the top reads “Hallacas (Mercedes M.)… Splendid!”. The copy is very faint and stops before the dough and the assembly. Some amounts have pencil notes beside them: “3 chickens” next to the hen, “2½” next to the pork and “3 kg” next to the beef.",
+    pendientes: ["The following pages are missing: how to make the dough and how to assemble, tie and boil the hallacas.", "The stew cuts off at “…and we taste the”. How does it go on?", "Are the pencil notes (3 chickens, 2½ kg pork, 3 kg beef) the new amounts?", "The list says “4 peppers” either “chopped” or “hot”: which is it?", "Capers, olives and raisins: ½ kg or ¼ kg of each?", "The “WATCH OUT!” about the corn is faint: how much water goes in to stop the cooking, and what does “until it's 4 fingers from the rim” mean?", "Bacon appears twice (½ kg in each list): is it 1 kg in total?", "The pages are out of order and the numbers repeat: are the meats softened on day one and chopped on day two?"],
+    tiempoTexto: "2 days",
+    porcionesTexto: "42 hallacas and 44 bollos",
+    ing: ["The meats::Boiling hen (in pencil: 3 chickens)", "Pork (in pencil: 2½)", "Beef flank (in pencil: 3 kg)", "Serrano ham", "Bacon (speck)", "Bacon (listed again on the second page)", "The dough::Dried corn kernels", "Lard", "Butter", "Annatto seeds", "The sofrito::Tomatoes", "Peeled capsicums", "Chopped (or hot, to confirm) capsicums", "Onions", "Garlic", "Spring onions", "Bunch of mixed herbs (compuesto)", "Chilli and cumin", "Wine", "The garnishes::Mustard pickles", "Capers, olives and raisins (each)", "Eggs (1½ dozen)", "The leaves::Banana leaves, glossy and tender"],
+    pasos: [["Split the leaves", "Open each leaf out flat and find its natural tears: slip a fingernail in there and tear it into pieces. The best squares, soft and supple, are for spreading the dough (the base). Other squares are for wrapping. Smaller squares are for a thinner layer of dough that goes on top as a lid. Separately, strips for the ties.", "Day 1"], ["Wash and store the leaves", "Wash the split leaves in warm water until clean, dry them and sort them by size. Keep them in the fridge, on the bottom shelf above the crisper drawers (with the lowest tray taken out)."], ["Boil the eggs", "Put the eggs on to boil."], ["Parboil the corn", "Parboil the corn in a large pot, because it swells a lot. Take it off the heat when the kernel is white but the heart is still hard (hard, but not too hard)."], ["Watch out! Stop the cooking", "At this point all the parboiled corn has to be cooled to “shock” the cooking. According to the (very faint) page, you pour in a pot of about two cups of water and the kernels absorb it; that way, once ground, the dough comes out softer."], ["Prep the onions, garlic and tomatoes", "Put the onions, garlic and capsicums in water. Peel the garlic. Peel the onions in the warm water and cut them across the middle: the big outer rings go on a platter and the centre is chopped for the sofrito. Halve the tomatoes, squeeze out the juice in a colander without crushing them, and dice them."], ["Prep the capsicums", "For the sofrito, cut them into thin strips and then small pieces. For the garnish, rub them with lard, roast them on a rack over low heat until the skin loosens, peel them, cut them into thin strips and keep them in a covered glass jar."], ["Fry the sofrito", "Crush the peeled garlic in a mortar. Melt ¼ kg of lard with the annatto seeds to colour it. Add the garlic, onion and capsicum over medium heat, only until the onion turns translucent, without cooking it any further. This is important! Season with salt, cumin and pepper or hot chilli."], ["Set the sofrito aside", "Keep the sofrito in the large pot. This is where the seasoned annatto lard for the corn dough comes from. Half is kept for the next day."], ["Soften the meats", "If you have a big pot, cook all the meats together: beef, pork, bacon and hen. If not, in separate pots. With salt, plenty of water, spring onion, capsicum, garlic, parsley and the herb bunch, simmer until tender without overcooking (the hen takes longer). Keep the stock in the freezer and the meats on a tray in the fridge."], ["Cut the ham", "Cut the ham into thin strips and keep it in a covered glass jar."], ["Grind the corn", "First thing in the morning, grind the corn very fine.", "Day 2"], ["Chop the meats", "The pork in 1 to 2 cm cubes. The bacon in strips 2 to 3 cm long and 1 cm wide. The beef and hen in small cubes, except the breast, which is cut into long strips for the garnish."], ["Make the stew", "Add all the chopped meats (without the breast) to half the sofrito and stir well. Add about half the stock, cumin, wine to taste and capers. Bring to a gentle simmer and taste… (the page cuts off here)."]]
+  },
+  "antipasto-piera": {
+    titulo: "Antipasto", descripcion: "Venezuelan-style antipasto of tuna and sardines with carrot, cauliflower, onion, capsicum and olives, cooked in a sweet-and-sour tomato sauce.",
+    nota: "From Aunt Piera's notebook. Eat it cold, with crackers or bread.",
+    pendientes: ["Is it 500 g of each vegetable or 500 g in total?", "Cucumber is in the list but not in the method: when does it go in?", "Roughly how long does it cook?"],
+    ing: ["Tuna (about 3 tins)", "Sardines in tomato sauce", "Carrot, cauliflower, onion, cucumber and capsicum", "Olives", "Tomato paste", "Tomato sauce", "Vinegar", "Oil", "Sugar", "Salt"],
+    pasos: [["Warm the liquids", "Put the vinegar and oil in a pot over low heat."], ["Add the vegetables", "Add the carrot, cauliflower, capsicum, onion and olives to the pot, all sliced into rounds."], ["Tuna and sardines", "Then add the tuna, sardines, salt and sugar."], ["The sauces", "Finally, the tomato sauce and paste. Cook until it's no longer very runny."]]
+  },
+  "quesillo-piera": {
+    titulo: "Aunt Piera's quesillo", descripcion: "Condensed-milk quesillo (Venezuelan flan) with a touch of milk powder and vanilla, on caramel.",
+    nota: "From Aunt Piera's notebook. The notebook only lists the ingredients.",
+    pendientes: ["How is it made? (do you blend everything?)", "How long and at what temperature? In a water bath, in the oven or in the pressure cooker?"],
+    ing: ["The quesillo::Condensed milk", "Water", "Milk powder", "Eggs", "Vanilla", "The caramel::Sugar", "Water"]
+  },
+  "calabacin-vinagreta": {
+    titulo: "Marinated zucchini", descripcion: "Zucchini slices steeped in hot vinegar water and dressed with a blended garlic, basil, parsley and coriander sauce.",
+    nota: "From Aunt Piera's notebook.",
+    tiempoTexto: "About 6 h",
+    ing: ["The zucchini::Zucchini", "Salt", "The vinegar water::Vinegar", "Water", "The sauce::Garlic", "Basil", "Parsley", "Coriander", "Oil", "Pepper and salt"],
+    pasos: [["Slice and salt", "Slice the zucchini thinly, salt them and put a weight on top.", "4 h or more"], ["Boil the vinegar water", "Bring one part vinegar to two parts water to the boil. When it boils, turn off the heat."], ["Steep", "Put the zucchini in the hot water and leave them there.", "About 2 h"], ["Make the sauce", "Drain them. Blend the garlic, basil, parsley, coriander, oil, pepper and salt, and pour the sauce over the zucchini."]]
+  },
+  "berenjenas-vinagreta": {
+    titulo: "Marinated eggplant", descripcion: "Eggplant strips salted, steeped in hot vinegar water and dressed with garlic, oregano and oil.",
+    nota: "From Aunt Piera's notebook.",
+    pendientes: ["How long do the eggplants stay in the vinegar water?"],
+    ing: ["The eggplants::Eggplants", "Salt (plenty)", "The vinegar water::Water", "Vinegar", "To dress::Garlic", "Oregano", "Pepper and salt", "Oil"],
+    pasos: [["Slice and salt", "Cut the eggplants into strips and put them in a colander with plenty of salt and a weight on top.", "4 h or more"], ["Boil the vinegar water", "Bring two parts water to one part vinegar to the boil. As soon as it boils, turn off the heat."], ["Submerge", "Add the eggplants and put a plate on top to keep them under."], ["Squeeze and dress", "Then squeeze them out and dress with garlic, oregano, pepper, salt and oil."]]
+  },
+  "pay-queso-naranja": {
+    titulo: "Orange ricotta pie", descripcion: "A Marie biscuit base, a ricotta and orange filling and meringue on top.",
+    nota: "From Aunt Piera's notebook. The yolks go in the filling and the whites in the meringue.",
+    pendientes: ["“1½ Marie biscuits”: is that 1½ packets?", "How is the base made? (crush the biscuits with melted butter? bake it first?)"],
+    tiempoTexto: "40 min baking",
+    ing: ["The base::Marie biscuits (to confirm)", "Butter", "The filling::Ricotta", "Egg yolks", "Oranges (the juice)", "Sugar", "Vanilla", "The meringue::Egg whites", "Sugar (level)"],
+    pasos: [["The base", "Make the biscuit base in the pie dish."], ["The filling", "Mix all the filling ingredients and pour into the dish."], ["Bake", "Bake at 180 °C.", "About 30 min"], ["The meringue", "Beat the 3 egg whites with the 7 tablespoons of sugar into a meringue."], ["Pipe and brown", "Pipe the meringue over the pie and bake a little longer.", "10 min"]]
+  },
+  "pay-queso-piera": {
+    titulo: "Cheesecake pie", descripcion: "A cream cheese pie on a Marie biscuit base, topped with jam.",
+    nota: "From Aunt Piera's notebook.",
+    pendientes: ["What oven temperature?", "“1 large cream cheese”: how many grams?"],
+    tiempoTexto: "50 min baking",
+    ing: ["The base::Crushed Marie biscuits", "Melted margarine", "Sugar", "The filling::Large block of cream cheese", "Eggs", "Sugar", "Vanilla", "To finish::Jam"],
+    pasos: [["The base", "Mix the biscuits, margarine and sugar, press into the dish and bake until golden.", "About 5 min"], ["The filling", "Blend the cream cheese, eggs, sugar and vanilla."], ["Bake", "Pour the filling over the base and bake.", "40 to 45 min"], ["The jam", "Once cool, spread the jam on top."]]
+  },
+  "aderezo-cesar": {
+    titulo: "Caesar salad dressing", descripcion: "An emulsified dressing of egg yolks, lemon and anchovies, with the oil drizzled in.",
+    nota: "From Aunt Piera's notebook.",
+    aviso: "It contains raw egg yolks: not recommended for pregnant women, young children, older people or anyone with low immunity. Use very fresh eggs and keep it in the fridge.",
+    pendientes: ["“½ of oil”: is it ½ cup?", "When does the garlic go in?"],
+    ing: ["Egg yolks", "Lemon juice", "Anchovy fillets", "Garlic", "Oil (to confirm)"],
+    pasos: [["Mix", "Mix the yolks with the lemon juice and anchovies."], ["Emulsify", "Drizzle in the oil in a thin stream, whisking constantly."]]
+  },
+  "vinagreta-piera": {
+    titulo: "Vinaigrette", descripcion: "A mild vinaigrette with a touch of sugar and mustard, and chopped coriander if you like.",
+    nota: "From Aunt Piera's notebook.",
+    ing: ["Oil", "Vinegar", "Water", "Sugar", "Salt", "Mustard", "Chopped coriander"],
+    pasos: [["Mix", "Mix all the ingredients well. Add chopped coriander if you like."]]
+  },
+  "arlequin": {
+    titulo: "Harlequin (sweet capsicum relish)", descripcion: "Capsicums of several colours cooked in a vinegar syrup until glossy.",
+    nota: "From Aunt Piera's notebook. The photo cuts off the page: the end of the method is missing.",
+    pendientes: ["The end of the page is missing: how does the method finish?", "How are the capsicums cut?"],
+    ing: ["Capsicums of several colours", "Water", "Sugar", "Vinegar"],
+    pasos: [["Cook", "Cook all the ingredients until the mixture turns glossy and syrupy…"]]
+  },
   "agua-arroz": {
     titulo: "Rice water fertiliser", descripcion: "A homemade fertiliser for misting plant leaves.",
     facts: [["How often", "Up to twice a week"]],
@@ -3621,7 +3941,7 @@ const UI = {
 const t = k => UI[LANG][k];
 
 const LABELS = {
-  "Todas": "All", "Panes": "Breads", "Dulces": "Sweets", "Platos fuertes": "Mains", "Cocina árabe": "Middle Eastern", "Desayunos": "Breakfast", "Sopas": "Soups", "Acompañantes": "Sides", "Pastas y salsas": "Pasta & sauces", "Pasapalos": "Starters & snacks", "Mamá": "Mum",
+  "Todas": "All", "Panes": "Breads", "Dulces": "Sweets", "Platos fuertes": "Mains", "Cocina árabe": "Middle Eastern", "Desayunos": "Breakfast", "Sopas": "Soups", "Acompañantes": "Sides", "Pastas y salsas": "Pasta & sauces", "Pasapalos": "Starters & snacks", "Aderezos": "Dressings & relishes", "Tía Piera": "Aunt Piera", "Mamá": "Mum",
   "Para la piel": "Skin care", "Hierbas medicinales": "Medicinal herbs", "Para las plantas": "For the garden", "Para la salud": "For health", "Para el cuerpo": "For the body", "Para el cabello": "For hair", "Fermenta": "Ferments", "Macera": "Infuses", "Dosis": "Dose",
   "La familia": "Family", "Suegra": "My mother-in-law", "Fácil": "Easy", "Media": "Medium", "Difícil": "Hard",
   "Frecuencia": "How often", "Se deja": "Leave on"
@@ -3637,9 +3957,10 @@ const PERSONAS = {
   "La familia": { e: "🏡", es: "Recetas de casa", en: "Home recipes", c: "#fff0bf", a: "#ffb81f", tx: "#8a5a00" },
   "Caroline": { e: "☕", es: "Suegra", en: "Mother-in-law", c: "#e6ddff", a: "#8b6cff", tx: "#4b2fb0" },
   "Armando Scannone": { e: "📖", es: "Chef venezolano", en: "Venezuelan chef", c: "#d3ecff", a: "#3d9cf0", tx: "#135a96" },
-  "Vane Maia": { e: "🌻", es: "Amiga", en: "Friend", c: "#d4f4dd", a: "#22b35e", tx: "#14653a" }
+  "Vane Maia": { e: "🌻", es: "Amiga", en: "Friend", c: "#d4f4dd", a: "#22b35e", tx: "#14653a" },
+  "Tía Piera": { e: "🌺", es: "Tía", en: "Aunt", c: "#ffe1cc", a: "#ff7a2f", tx: "#9a3d00" }
 };
-const ORDEN_PERSONAS = ["Memeyita", "La familia", "Caroline", "Armando Scannone", "Vane Maia"];
+const ORDEN_PERSONAS = ["Memeyita", "Tía Piera", "La familia", "Caroline", "Armando Scannone", "Vane Maia"];
 const fuenteDe = r => r.fuente && FUENTES[r.fuente];
 
 /* Unidades: clave → [singular ES, plural ES, singular EN, plural EN] */
@@ -3725,7 +4046,7 @@ function fmt(n) {
 const tiempoDe = r => r.tiempoTexto || (r.tiempo ? tiempo(r.tiempo) : "");
 const porcDe = r => r.porcionesTexto || r.porciones || "";
 /* En pesos, volúmenes, gotas y porcentajes se muestran los decimales exactos (98,4 g; 0,13 g) */
-const EXACTAS = ["g", "kg", "ml", "l", "%", "gotas", "oz", "fl oz"];
+const EXACTAS = ["g", "ml", "%", "gotas", "oz", "fl oz"];
 function fmtDec(n, k) {
   const r = k === 1 || k === undefined ? 1000 : (n >= 10 ? 1 : 10);
   const s = String(Math.round(n * r) / r);
@@ -3889,7 +4210,7 @@ function renderDetail(base) {
       ${(r.pendientes || []).length ? `<section class="pendbox" aria-labelledby="h-pend">
         <h2 id="h-pend">⚠️ ${t("pendTitulo")}</h2>
         <ul>${r.pendientes.map(q => `<li>${esc(q)}</li>`).join("")}</ul>
-        <p>${["Memeyita", "Caroline", "Vane Maia"].includes(r.de) ? t("pendSub")(r.de) : t("pendGen")}</p>
+        <p>${["Memeyita", "Caroline", "Vane Maia", "Tía Piera"].includes(r.de) ? t("pendSub")(lbl(r.de)) : t("pendGen")}</p>
       </section>` : ""}
 
       ${aviso ? `<p class="aviso">${aviso}</p>` : ""}
